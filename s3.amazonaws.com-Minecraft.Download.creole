@@ -177,4 +177,4 @@ I think this is pretty self-explanatory. It tells us which versions are latest f
 Let's say we want to download snapshot 13w16a. This is how the URL will look:
 http://s3.amazonaws.com/Minecraft.Download/versions/13w16a/13w16a.jar
 And this is the template:{{{http://s3.amazonaws.com/Minecraft.Download/versions/<VERSION>/<VERSION>.jar}}}
-**ATTENTION: THIS IS NOT THE WHOLE PROCESS OF INSTALLING A NEW VERSION! YOU ALSO NEED TO DOWNLOAD LIBRARIES AND EXTRACT THEM! GO TO THIS PAGE TO FIND OUT MORE**
+**ATTENTION: THIS IS NOT THE WHOLE PROCESS OF INSTALLING A NEW VERSION! YOU ALSO NEED TO DOWNLOAD LIBRARIES AND EXTRACT THEM! [[GO TO THIS PAGE TO FIND OUT MORE|Extended-version-information]]**
