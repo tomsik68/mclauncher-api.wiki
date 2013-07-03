@@ -15,4 +15,4 @@ Before writing a software, you should think about what it should do. My launcher
 So as we have these features written, we should now tell the order. I chose the easiest order: Do it as we do it while launching minecraft: First, I'll work on login, then remember profile, version list, version install, install libraries, run minecraft, install textures & resources,...
 === Documentation ===
 I'll be documenting these segments of work as I'll work on them, so others will be able to learn from my resources. Sections currently documented:
-* [[https://github.com/tomsik68/custom-mclauncher/wiki/Minecraft-legacy-login|Minecraft legacy login(via login.minecraft.net)]]
+* [[Minecraft-legacy-login|Minecraft legacy login(via login.minecraft.net)]]
