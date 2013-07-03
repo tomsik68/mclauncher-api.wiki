@@ -19,3 +19,4 @@ I'll be documenting these segments of work as I'll work on them, so others will 
 * [[New login|New-Minecraft-authentication-a.k.a.-Yggdrasil]]
 * [[Working directory location|Working-directory]]
 * [[Check status of login servers|Mojang-Services-Status]]
+* [[Where to download minecraft.jar|Where-to-download-minecraft.jar]]
