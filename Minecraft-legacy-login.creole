@@ -6,7 +6,7 @@
 === Process ===
 
 ====Connect to login.minecraft.net using HTTPS====
-The public key has to be the same as minecraft.key in official launcher. I'll upload it here later.
+The public key has to be the same as minecraft.key in official launcher which can be downloaded at [[MinecraftDownload site|http://s3.amazonaws.com/MinecraftDownload/launcher/MinecraftLauncher.jar]]
 ==== Send data via post ====
 
 {{{user=<username>&password=<password>&version=13}}}
