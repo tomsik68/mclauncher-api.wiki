@@ -16,7 +16,7 @@ So as we have these features written, we should now tell the order. I chose the 
 === Documentation ===
 I'll be documenting these segments of work as I'll work on them, so others will be able to learn from my resources. Sections currently documented:
 * [[Minecraft legacy login(via login.minecraft.net)|Minecraft-legacy-login]]
-* [[New login|New-Minecraft-authentication-a.k.a.-Yggdrasil]]
+* [[New login(Yggdrasil)|New-Minecraft-authentication-a.k.a.-Yggdrasil]]
 * [[Working directory location|Working-directory]]
 * [[Check status of login servers|Mojang-Services-Status]]
 * [[Where to download minecraft.jar|Where-to-download-minecraft.jar]]
