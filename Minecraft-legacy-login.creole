@@ -1,4 +1,3 @@
-
 === Prerequisities ===
 
 # Username
@@ -65,4 +64,6 @@ This is player-specific hex string which is unique identifier for a player. Beca
 ==== Errors ====
 If your received data don't contain {{{:}}} then you can tell it's some kind of error report. There can be multiple error reports:
 # "Bad Request" - You didn't include all parameters or some of parameters has invalid value.
-# ""
+# "Bad Login" - Wrong username/password
+=== What now? ===
+After you logged in successfully, I recommend you wait until more stuff is documented ;)
