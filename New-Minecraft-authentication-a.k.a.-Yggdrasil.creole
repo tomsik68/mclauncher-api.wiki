@@ -1,0 +1,27 @@
+The new authentication system uses HTTPS + JSON data to handle authentication. It offers 2 ways of logging in: Session ID-based or password-based, while Session ID-based is preferred one. 
+Every client gets an UUID generated on the first launcher run. This UUID is used later in logging in and is called client token.
+=== Prerequisities ===
+* Client token is generated
+=== Session ID-based ===
+==== Prepare the request ====
+The request is a JSON data structure, so I'll just paste an example one:
+{{{
+{
+    "clientToken": "3ad0e077-0ea1-4a55-a89e-a65e189219f",
+    "accessToken": "6541g415641g1116as48df85s4daf6854",
+    "selectedProfile": ???(unknown, probably profile selected in launcher)
+}
+}}}
+As clientToken, you need to pass the UUID you generated. As accessToken, you need the session id. This means you must have done password authentication before, because in password authentication you get the session id, which you need.
+==== Send the request ====
+Request is sent to https://authserver.mojang.com/refresh as HTTPS post request. You also need to set Content-Type to {{{application/json}}}.
+==== Receive the response ====
+You should receive a response to your request:
+{{{
+{
+    "accessToken": "aer48sdf684sadf6f4",
+    "clientToken": "3ad0e077-0ea1-4a55-a89e-a65e189219f",
+    "selectedProfile": ???(unknown, probably profile selected in launcher),
+    "availableProfiles":[]???(unknown, probably used for synchronizing profiles on different PCs)
+}
+}}}
