@@ -1,0 +1,83 @@
+I think you should visit the page to find out what I'm talking about first: [[CLICK HERE TO VISIT IT|http://assets.minecraft.net/]]
+==== Understanding the XML ====
+I'll take a small snippet from the page:
+{{{
+<ListBucketResult>
+<Name>assets.minecraft.net</Name>
+<Prefix/><Marker/><MaxKeys>1000</MaxKeys><IsTruncated>false</IsTruncated>
+<Contents>
+<Key>11w47a/</Key>
+<LastModified>2011-11-24T13:17:43.000Z</LastModified>
+<ETag>"d41d8cd98f00b204e9800998ecf8427e"</ETag>
+<Size>0</Size>
+<Owner>
+<ID>716859f044bea9edd8ae4f8bd8f3ddc2563f65128e03d6217b69c44c849a446e</ID><DisplayName>jensbergensten</DisplayName>
+</Owner>
+<StorageClass>STANDARD</StorageClass>
+</Contents>
+}}}
+Ok let's look at some parts of it step by step:
+{{{
+<ListBucketResult>
+<Name>assets.minecraft.net</Name>
+<Prefix/><Marker/><MaxKeys>1000</MaxKeys><IsTruncated>false</IsTruncated>
+}}}
+We don't have to worry about this too much. It's just some information about the whole XML file. Nothing useful here.
+
+
+----
+
+
+{{{
+<Contents>
+<Key>11w47a/</Key>
+<LastModified>2011-11-24T13:17:43.000Z</LastModified>
+<ETag>"d41d8cd98f00b204e9800998ecf8427e"</ETag>
+<Size>0</Size>
+<Owner>
+<ID>716859f044bea9edd8ae4f8bd8f3ddc2563f65128e03d6217b69c44c849a446e</ID><DisplayName>jensbergensten</DisplayName>
+</Owner>
+<StorageClass>STANDARD</StorageClass>
+</Contents>}}}
+This is the interesting part. You'll find a lots of these on the page. I'm going to go through this deeper:
+{{{
+<Key>11w47a/</Key>
+}}}
+This is the version of minecraft.
+
+
+----
+
+
+{{{
+<LastModified>2011-11-24T13:17:43.000Z</LastModified>
+}}}
+Its release date
+
+
+----
+
+{{{
+<ETag>"d41d8cd98f00b204e9800998ecf8427e"</ETag>
+}}}
+MD5 checksum of the file.
+
+
+----
+
+{{{
+<Size>0</Size>
+}}}
+Size of the file. This is actually a directory, so it has no size.
+
+
+----
+
+
+{{{
+<Owner>
+<ID>716859f044bea9edd8ae4f8bd8f3ddc2563f65128e03d6217b69c44c849a446e</ID><DisplayName>jensbergensten</DisplayName>
+</Owner>
+<StorageClass>STANDARD</StorageClass>
+}}}
+This is information about who uploaded the file and storage class. I have no clue what storage class is, but we don't have to worry about this too much.
