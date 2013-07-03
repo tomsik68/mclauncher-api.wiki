@@ -9,10 +9,10 @@ The request is a JSON data structure, so I'll just paste an example one:
 {
     "clientToken": "3ad0e077-0ea1-4a55-a89e-a65e189219f",
     "accessToken": "6541g415641g1116as48df85s4daf6854",
-    "selectedProfile": ???(unknown, probably profile selected in launcher)
+    "selectedProfile": ""
 }
 }}}
-As clientToken, you need to pass the UUID you generated. As accessToken, you need the session id. This means you must have done password authentication before, because in password authentication you get the session id, which you need.
+As clientToken, you need to pass the UUID you generated. As accessToken, you need the session id. This means you must have done password authentication before, because in password authentication you get the session id, which you need. selectedProfile is probably profile selected in launcher.
 ==== Send the request ====
 Request is sent to https://authserver.mojang.com/refresh as HTTPS post request. You also need to set Content-Type to {{{application/json}}}.
 ==== Receive the response ====
