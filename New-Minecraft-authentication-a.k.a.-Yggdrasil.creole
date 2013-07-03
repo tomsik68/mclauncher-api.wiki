@@ -21,10 +21,15 @@ You should receive a response to your request:
 {
     "accessToken": "aer48sdf684sadf6f4",
     "clientToken": "3ad0e077-0ea1-4a55-a89e-a65e189219f",
-    "selectedProfile": ""
-    "availableProfiles":[]
+    "selectedProfile": "",
+    "availableProfiles":[],
+    "error": "",
+    "errorMessage":""
+    
 }
 }}}
+error and errorMessage are used for handling errors.
+
 Usage of selectedProfile and availableProfiles is for now unknown.
 === Password-based authentication ===
 ==== Prepare the request ====
@@ -45,3 +50,5 @@ Agent has always values in JSON structure. It's probably that they're using one 
 Request is sent to https://authserver.mojang.com/authenticate as HTTPS post request. You also need to set Content-Type to {{{application/json}}}.
 ==== Receive the response ====
 Response is the same as above.
+=== Log Out ===
+This authentication system also allows you to log out. Logging out just invalidates the session id.
