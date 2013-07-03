@@ -1,3 +1,9 @@
+No, I don't have a clue why this is called Yggdrasil ;).
+
+
+----
+
+
 The new authentication system uses HTTPS + JSON data to handle authentication. It offers 2 ways of logging in: Session ID-based or password-based, while Session ID-based is preferred one. 
 Every client gets an UUID generated on the first launcher run. This UUID is used later in logging in and is called client token.
 === Prerequisities ===
