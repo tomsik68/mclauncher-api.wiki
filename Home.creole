@@ -14,9 +14,12 @@ Before writing a software, you should think about what it should do. My launcher
 === Work Ordering ===
 So as we have these features written, we should now tell the order. I chose the easiest order: Do it as we do it while launching minecraft: First, I'll work on login, then remember profile, version list, version install, install libraries, run minecraft, install textures & resources,...
 === Documentation ===
-I'll be documenting these segments of work as I'll work on them, so others will be able to learn from my resources. Sections currently documented:
+I'll be documenting these segments of work as I'll work on them, so others will be able to learn from my resources. 
+
+Sections currently documented(the sections are sorted depending on which is happening first in the launcher):
+* [[Check status of login servers|Mojang-Services-Status]]
 * [[Minecraft legacy login(via login.minecraft.net)|Minecraft-legacy-login]]
 * [[New login(Yggdrasil)|New-Minecraft-authentication-a.k.a.-Yggdrasil]]
+* [[Old login information saving|Old-login-info-saving]]
 * [[Working directory location|Working-directory]]
-* [[Check status of login servers|Mojang-Services-Status]]
 * [[Where to download minecraft.jar|Where-to-download-minecraft.jar]]
