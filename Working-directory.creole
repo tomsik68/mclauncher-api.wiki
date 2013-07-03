@@ -1,0 +1,18 @@
+=== Introduction ===
+Working directory is obviously .minecraft. So what's this page about? This page is about WHERE the working directory is on different platforms. Working directory can also be changed, but we'll get to that later. This page describes where is the default working directory.
+=== Operating Systems recognized by minecraft ===
+# Windows - Any operating system with "win" in its name
+# Linux - Any operating system with "linux" or "unix" in its name
+# Solaris - Any operating system with "solaris" or "sunos" in its name
+# Macintosh - Any operating system with "macos" in its name
+=== Where is the working directory? ===
+==== Windows ====
+%APPDATA%/.minecraft
+
+or if %APPDATA% is not defined:
+
+<user.home>/.minecraft
+==== Linux, Solaris ====
+<user.home>/.minecraft
+==== Macintosh ====
+<user.home>/Library/Application Support/.minecraft
