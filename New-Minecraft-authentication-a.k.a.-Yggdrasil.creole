@@ -52,3 +52,23 @@ Request is sent to https://authserver.mojang.com/authenticate as HTTPS post requ
 Response is the same as above.
 === Log Out ===
 This authentication system also allows you to log out. Logging out just invalidates the session id.
+==== Prepare the request ====
+Here is the request:
+{{{
+{
+    "accessToken":"aer48sdf684sadf6f4",
+    "clientToken":"3ad0e077-0ea1-4a55-a89e-a65e189219f"
+}
+}}}
+accessToken is the session id you want to log out. clientToken is the UUID.
+==== Send the request ====
+Request is sent to https://authserver.mojang.com/invalidate as HTTPS post request. You also need to set Content-Type to {{{application/json}}}.
+==== Response ====
+This time, response is nothing more than this:
+{{{
+{
+    "error":"",
+    "errorMessage:""
+}
+}}}
+Both of the fields are used for error handling.
