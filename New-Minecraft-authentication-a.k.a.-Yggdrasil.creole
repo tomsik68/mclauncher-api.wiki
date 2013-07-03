@@ -21,7 +21,27 @@ You should receive a response to your request:
 {
     "accessToken": "aer48sdf684sadf6f4",
     "clientToken": "3ad0e077-0ea1-4a55-a89e-a65e189219f",
-    "selectedProfile": ???(unknown, probably profile selected in launcher),
-    "availableProfiles":[]???(unknown, probably used for synchronizing profiles on different PCs)
+    "selectedProfile": ""
+    "availableProfiles":[]
 }
 }}}
+Usage of selectedProfile and availableProfiles is for now unknown.
+=== Password-based authentication ===
+==== Prepare the request ====
+Again a JSON data:
+{{{
+{
+    "agent":{
+        "name": "Minecraft",
+        "version": "1"
+    },
+    "username": "Tomsik68@gmail.com",
+    "password": "mypassword",
+    "clientToken": "3ad0e077-0ea1-4a55-a89e-a65e189219f"
+}
+}}}
+Agent has always values in JSON structure. It's probably that they're using one login server for all their games. clientToken is the UUID.
+==== Send the request ====
+Request is sent to https://authserver.mojang.com/authenticate as HTTPS post request. You also need to set Content-Type to {{{application/json}}}.
+==== Receive the response ====
+Response is the same as above.
