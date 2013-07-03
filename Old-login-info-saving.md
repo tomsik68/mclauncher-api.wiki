@@ -1,0 +1,2 @@
+The old school login information saving uses file called lastlogin.
+This file is encrypted using PBE5 with MD5 and DES encryption. I don't know much about the cipher, you can decompile [[the old launcher|http://s3.amazonaws.com/MinecraftDownload/launcher/MinecraftLauncher.jar]] for yourself to take a look.
