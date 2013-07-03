@@ -87,4 +87,5 @@ A strategy I use to find minecraft version in the XML mess is, that I check if t
 <Contents><Key>11w47a/minecraft.jar</Key><LastModified>2011-11-24T13:20:06.000Z</LastModified><ETag>"2ad75c809570663ec561ca707983a45b"</ETag><Size>2242242</Size><Owner><ID>716859f044bea9edd8ae4f8bd8f3ddc2563f65128e03d6217b69c44c849a446e</ID><DisplayName>jensbergensten</DisplayName></Owner><StorageClass>STANDARD</StorageClass></Contents>
 }}}
 === Download the jar! ===
-Finally, as we parsed the XML we can now download a JAR. Suppose we found a version with this key: {{{11w47a/minecraft.jar}}}. If we want to download it, all we have to do is to prefix it with http://assets.minecraft.net/. So the final URL for downloading is: {{{http://assets.minecraft.net/11w47a/minecraft.jar}}} You can try it. It actually works
+Finally, as we parsed the XML we can now download a JAR. Suppose we found a version with this key: {{{11w47a/minecraft.jar}}}. If we want to download it, all we have to do is to prefix it with {{{http://assets.minecraft.net/}}}. So the final URL for downloading is: {{{http://assets.minecraft.net/11w47a/minecraft.jar}}} You can try it, it actually works
+http://assets.minecraft.net/11w47a/minecraft.jar
