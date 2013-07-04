@@ -77,3 +77,39 @@ This time, response is nothing more than this:
 }
 }}}
 Both of the fields are used for error handling.
+=== Errors ===
+Errors can also be handled by HTTP error codes. So these are codes I've discovered so far:
+* 400 = bad request, not enough data
+* 403 = forbidden, invalid username/password
+=== Client <-> Server communication example ===
+I didn't entirely understand the communication between client and server, so I prepared some communication snippets for you. I've removed some values of course. Removed values are replaced by blahblahblah.
+==== Password authentication ====
+* Request:
+{{{
+{
+  "username": "Tomsik68@gmail.com",
+  "clientToken": "blahblahblah",
+  "password": "blahblahblah",
+  "agent": {
+    "name": "Minecraft",
+    "version": 1
+  }
+}
+}}}
+* Response: 
+{{{
+{
+  "accessToken": "blahblahblah",
+  "clientToken": "blahblahblah",
+  "availableProfiles": [
+    {
+      "id": "blahblahblah",
+      "name": "Tomsik68"
+    }
+  ],
+  "selectedProfile": {
+    "id": "blahblahblah",
+    "name": "Tomsik68"
+  }
+}
+}}}
