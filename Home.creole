@@ -13,6 +13,10 @@ Before writing a software, you should think about what it should do. My launcher
 # Features users request
 === Work Ordering ===
 So as we have these features written, we should now tell the order. I chose the easiest order: Do it as we do it while launching minecraft: First, I'll work on login, then remember profile, version list, version install, install libraries, run minecraft, install textures & resources,...
+=== Libraries ===
+I can't create the entire launcher on my own, so I'll be using some libraries, which I'll list here:
+* JSON-smart 1.1.1 - A small & fast JSON parsing library - http://code.google.com/p/json-smart/
+* NBTLib - My own library for manipulating NBT stuff (currently not public, working on public release)
 === Documentation ===
 I'll be documenting these segments of work as I'll work on them, so others will be able to learn from my resources. 
 
