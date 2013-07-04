@@ -113,3 +113,23 @@ I didn't entirely understand the communication between client and server, so I p
   }
 }
 }}}
+==== Session authentication ====
+* Request:
+{{{
+{
+  "selectedProfile": null,
+  "accessToken": "blahblahblah",
+  "clientToken": "blahblahblah"
+}
+}}}
+* Response: 
+{{{
+{
+  "accessToken": "blahblahblah",
+  "clientToken": "blahblahblah",
+  "selectedProfile": {
+    "id": "blahblahblah",
+    "name": "Tomsik68"
+  }
+}
+}}}
