@@ -82,7 +82,7 @@ Errors can also be handled by HTTP error codes. So these are codes I've discover
 * 400 = bad request, not enough data
 * 403 = forbidden, invalid username/password
 === Client <-> Server communication example ===
-I didn't entirely understand the communication between client and server, so I prepared some communication snippets for you. I've removed some values of course. Removed values are replaced by blahblahblah.
+I didn't entirely understand the communication between client and server, so I captured some communication snippets for you. I've removed some values of course. Removed values are replaced by blahblahblah.
 ==== Password authentication ====
 * Request:
 {{{
