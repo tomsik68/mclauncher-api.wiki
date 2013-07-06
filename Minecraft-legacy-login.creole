@@ -2,6 +2,7 @@
 
 # Username
 # Password
+# User has minecraft or mojang account
 
 === Process ===
 
