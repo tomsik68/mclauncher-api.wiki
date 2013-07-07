@@ -1,0 +1,7 @@
+=== Introduction ===
+This page is about loading minecraft versions which are older than 1.5.2. These are currently all versions from [[assets.minecraft.net|assets.minecraft.net]].
+=== Initialising ===
+# Load minecraft.jar
+# Load LWJGL libraries
+# Define LWJGL environment variables
+# Zzzzzzzzzzzzzzzzzzzzzzzzzzzzzzzzzz huh?! I should go sleep[0:00 here :) hello 8. July and good night or morning or whatever...]
