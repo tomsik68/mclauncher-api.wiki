@@ -1,7 +1,21 @@
 === Introduction ===
 This page is about loading minecraft versions which are older than 1.5.2. These are currently all versions from [[assets.minecraft.net|assets.minecraft.net]].
+=== How does this work? ===
+Minecraft is an applet thingy. That means, you need to create an AppletStub for it. This AppletStub should hold some parameters which minecraft can later retrieve(parameters written in //itallics// are optional:
+# username - Case-correct username, which can be retrieved via login process.
+# latestversion - This is not used anymore, as you're creating custom AppletStub, but it was used to compare versions. Can be retrieved via legacy login process.
+# downloadticket - Can be retrieved via legacy login, always has value {{{deprecated}}}
+# sessionid - Very important field, can be retrieved in any login process.
+# stand-alone - true/false - If minecraft applet is running in browser
+# demo - true/false - If this is demo
+# fullscreen - If minecraft should start in fullscreen mode
+# //server// - Server IP(if you specify IP, you need to specify port aswell)
+# //port// - Server port 
+If server IP & port are specified, client will connect to the server after startup.
+=== Relaunching ===
+Re-launching is widely-used method for loading older minecraft versions, because it allows you to allocate custom amount of RAM.
 === Initialising ===
 # Load minecraft.jar
 # Load LWJGL libraries
-# Define LWJGL environment variables
-# Zzzzzzzzzzzzzzzzzzzzzzzzzzzzzzzzzz huh?! I should go sleep[0:00 here :) hello 8. July and good night or morning or whatever...]
+# Define LWJGL environment variables - {{{org.lwjgl.librarypath}}} and {{{net.java.games.input.librarypath}}}. These variables should hold native libraries location(.so, .dll files)
+# 
