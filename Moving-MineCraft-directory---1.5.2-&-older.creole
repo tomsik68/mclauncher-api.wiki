@@ -1,0 +1,7 @@
+=== Introduction ===
+{{{%APPDATA%/.minecraft}}}, {{{/home/user/.minecraft}}}. These are some of common locations for the minecraft working directory. You can however change the directory, so minecraft will load with different saves, settings etc.
+=== Prerequisities ===
+* Java reflection knowledge
+=== How to do it ===
+# Find a field in class {{{net.minecraft.client.Minecraft}}} which is static and its class is java.io.File
+# Set its value to desired value(on null object)
