@@ -16,6 +16,12 @@ If server IP & port are specified, client will connect to the server after start
 Re-launching is widely-used method for loading older minecraft versions, because it allows you to allocate custom amount of RAM.
 === Initialising ===
 # Load minecraft.jar
-# Load LWJGL libraries
+# Load LWJGL JARs(lwjgl_applet.jar, lwjgl_util.jar, lwjgl.jar, jinput.jar, 
 # Define LWJGL environment variables - {{{org.lwjgl.librarypath}}} and {{{net.java.games.input.librarypath}}}. These variables should hold native libraries location(.so, .dll files)
-# 
+# Move game directory. This step is optional. MineCraft supports it, but it's not so easy for older versions. [[You can check it out HERE.|Moving-MineCraft-directory---1.5.2-&-older]]
+# Set AppletStub parameters
+# Set property {{{minecraft.applet.WrapperClass}}} to your AppletStub class
+# Create applet of class {{{net.minecraft.client.MinecraftApplet}}}, initialize it
+# Create Frame and add AppletStub to the frame
+# Add the applet to AppletStub & start it
+# MineCraft is running!
