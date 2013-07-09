@@ -2,6 +2,11 @@
 Minecraft as a game is not just a single JAR file. It also consist of sounds, music & translation files.
 === Where? ===
 Resources list is located at http://s3.amazonaws.com/MinecraftResources/ . It's XML-formatted, so I'll paste a resource entry here:
+
+
+----
+
+
 {{{
 <Contents>
 <Key>music/</Key>
@@ -12,6 +17,11 @@ Resources list is located at http://s3.amazonaws.com/MinecraftResources/ . It's 
 </Contents>
 }}}
 This is a directory resource. It tells your launcher to create directory at .minecraft/resources/music/
+
+
+----
+
+
 {{{
 <Contents>
 <Key>music/calm1.ogg</Key>
@@ -22,5 +32,10 @@ This is a directory resource. It tells your launcher to create directory at .min
 </Contents>
 }}}
 This is a file resource. It tells your launcher to download file http://s3.amazonaws.com/MinecraftResources/music/calm1.ogg to .minecraft/resources/music/calm1.ogg
+
+
+----
+
+
 ==== Directory vs File ====
 Recognizing directory entry is really easy. Directory entries always end with {{{/}}}.
