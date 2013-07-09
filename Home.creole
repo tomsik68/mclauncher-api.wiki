@@ -28,5 +28,6 @@ Sections currently documented(the sections are sorted depending on which is happ
 * [[Old login information saving|Old-login-info-saving]]
 * [[Working directory location|Working-directory]]
 * [[Where to download minecraft.jar|Where-to-download-minecraft.jar]]
+* [[Where to download minecraft resources(1.5.2 & older versions)|Where-to-download-minecraft-resources(1.5.2-&-older)]]
 === Utilities ===
 * JSON viewer - http://jsonviewer.stack.hu/
