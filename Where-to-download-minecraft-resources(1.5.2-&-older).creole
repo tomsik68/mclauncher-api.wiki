@@ -1,0 +1,26 @@
+=== Introduction ===
+Minecraft as a game is not just a single JAR file. It also consist of sounds, music & translation files.
+=== Where? ===
+Resources list is located at http://s3.amazonaws.com/MinecraftResources/ . It's XML-formatted, so I'll paste a resource entry here:
+{{{
+<Contents>
+<Key>music/</Key>
+<LastModified>2010-09-23T12:07:11.000Z</LastModified>
+<ETag>"d41d8cd98f00b204e9800998ecf8427e"</ETag>
+<Size>0</Size>
+<StorageClass>STANDARD</StorageClass>
+</Contents>
+}}}
+This is a directory resource. It tells your launcher to create directory at .minecraft/resources/music/
+{{{
+<Contents>
+<Key>music/calm1.ogg</Key>
+<LastModified>2010-10-30T19:51:26.000Z</LastModified>
+<ETag>"3c5b792652b43e9876b7e7b19c0b376b"</ETag>
+<Size>2530812</Size>
+<StorageClass>STANDARD</StorageClass>
+</Contents>
+}}}
+This is a file resource. It tells your launcher to download file http://s3.amazonaws.com/MinecraftResources/music/calm1.ogg to .minecraft/resources/music/calm1.ogg
+==== Directory vs File ====
+Recognizing directory entry is really easy. Directory entries always end with {{{/}}}.
