@@ -29,9 +29,5 @@ Sections currently documented(the sections are sorted depending on which is happ
 * [[Working directory location|Working-directory]]
 * [[Where to download minecraft.jar|Where-to-download-minecraft.jar]]
 * [[Where to download minecraft resources(1.5.2 & older versions)|Where-to-download-minecraft-resources(1.5.2-&-older)]]
-=== API makes things simplier ===
-With this API, launching minecraft will become much simplier than without it. I'm providing code snippets that will help you writing your own launcher:
-* [[Legacy Login|Legacy-Login-via-API]]
-* [[Yggdrasil Login|Yggdrasil-Login-via-API]]
 === Utilities ===
 * JSON viewer - http://jsonviewer.stack.hu/
