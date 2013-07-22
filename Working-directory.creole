@@ -3,7 +3,7 @@ Working directory is obviously .minecraft. So what's this page about? This page 
 === Operating Systems recognized by minecraft ===
 # Windows - Any operating system with "win" in its name
 # Linux - Any operating system with "linux" or "unix" in its name
-# Solaris - Any operating system with "solaris" or "sunos" in its name
+# Solaris - Any operating system with "solaris" or "sunos" in its name ** Note: Solaris is supported only by versions 1.5.2 and older. **
 # Macintosh - Any operating system with "macos" in its name
 === Where is the working directory? ===
 ==== Windows ====
