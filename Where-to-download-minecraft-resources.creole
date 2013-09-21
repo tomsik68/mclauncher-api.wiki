@@ -4,8 +4,8 @@ Minecraft as a game is not just a single JAR file. It also consist of sounds, mu
 Resources list is located at either {{{http://s3.amazonaws.com/MinecraftResources/}}} or {{{http://s3.amazonaws.com/Minecraft.Resources/}}} . 
 === Distinguishing between new & old versions ===
 There are 2 XML resource lists.
-+ One of these contains dot({{{.}}}) and the other one doesn't. That one with dot is actually newer. It contains resources for MC versions above 1.6.2. and its <res_dir> is at .minecraft/assets
-+ The other one doesn't contain dot({{{.}}}). This one is older, contains resources for MC versions 1.5.2 or older and its <res_dir> is at .minecraft/resource.
+* One of these contains dot({{{.}}}) and the other one doesn't. That one with dot is actually newer. It contains resources for MC versions above 1.6.2. and its <res_dir> is at .minecraft/assets
+* The other one doesn't contain dot({{{.}}}). This one is older, contains resources for MC versions 1.5.2 or older and its <res_dir> is at .minecraft/resource.
 === Analyzing ===
 It's XML-formatted, so I'll paste a resource entry here:
 
