@@ -13,8 +13,12 @@ These JARs are required:
 * jinput.jar
 * lwjgl.jar
 * lwjgl_util.jar
-Please note that this is also recommended order for loading them. It's not too important, but I didn't test other orders of loading them.
+Please note that this is also recommended order for loading them. It's not too important, but I didn't test other orders of loading them. 
 
+After you load all these JARs, you have to specify where native files are. Native files are .SO, .DLL etc. You must've downloaded them along with minecraft libraries :). There are 2 System properties that need to be set in order to work properly. The properties are: `org.lwjgl.librarypath` and `net.java.games.input.librarypath` and they're expected to be set to an absolute path of natives folder, which contains all native files. Something like this:
+`
+System.setProperty("org.lwjgl.librarypath", new File(gameDir,"bin"+File.separator+"natives").getAbsolutePath());`
+`System.setProperty("net.java.games.input.librarypath", new File(gameDir,"bin"+File.separator+"natives").getAbsolutePath());`
 ### Create AppletStub subclass
 Basically, you need to come up with something like [LauncherComponent](https://github.com/tomsik68/mclauncher-api/blob/master/src/sk/tomsik68/mclauncher/impl/versions/mcassets/LauncherComponent.java). Because my LauncherComponent is so messy, I'm going to note some important parts of it on this wiki page. First of all, it's really important that you register your launcher as a system property, or it may not work with forge etc. This is accomplished by: 
 
