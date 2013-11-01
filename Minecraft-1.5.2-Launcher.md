@@ -6,6 +6,7 @@ This page will be about launching minecraft 1.5.2 or older versions. These versi
 3. Set AppletStub parameters
 4. Add the AppletStub to a JFrame
 5. Run the AppletStub
+
 ### Load all libraries
 MineCraft doesn't run on pure java, so you need to load a few libraries before starting it. Loading libraries is done by using [CustomClassLoader](https://github.com/tomsik68/mclauncher-api/blob/master/src/sk/tomsik68/mclauncher/impl/versions/mcassets/CustomClassLoader.java). This ClassLoader basically allows you to add your own `java.io.File`s to classpath. So you can use it to add LWJGL JARs.
 
