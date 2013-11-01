@@ -1,13 +1,21 @@
 ### Summary
 This API Guide will conclude how to login using mclauncher-api.
-To start with any login, you need to get a profile. Either load it or get it from GUI text fields, it's up to you. On this page, I assume you've loaded a profile to `profile` variable.
+To start with any login, you need to get a profile. Either load it or get it from GUI text fields, it's up to you. On this page, I assume you've loaded a profile to `profile` variable. Everything you learn on this page is obtaining the Session object.
 ### Deciding on which login system you should use
 Minecraft contains 2 login systems. First one is the legacy login and the other one is called yggdrassil.
 Yggdrassil is newer, so I recommend you use it.
 
+### Logging in using Yggdrassil
+Yggdrassil supports 2 types of logging in:
+1. Using password
+2. Using session ID
+Session ID usage is however limited, since session IDs expire through time(idk how long is one session), which is why password login always works and session ID login doesn't. However, for both logins, you need to do the same stuff.
+    YDLoginService loginService = new YDLoginService();
+    loginService.load(Platform.getCurrentPlatform().getWorkingDirectory());
+    ISession session = loginService.login(profile);
+
 ### Logging in legacy style
-So legacy login with the API is extremely simple. All you need to do is this:
+Legacy login with the API is extremely simple. All you need to do is this:
 
-`LegacyLoginService loginService = new LegacyLoginService();
-
-ISession session = loginService.login(profile);`
+    LegacyLoginService loginService = new LegacyLoginService();
+    ISession session = loginService.login(profile);
