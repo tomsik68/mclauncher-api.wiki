@@ -29,5 +29,6 @@ Sections currently documented(the sections are sorted depending on which is happ
 * [[Working directory location|Working-directory]]
 * [[Where to download minecraft.jar|Where-to-download-minecraft.jar]]
 * [[Where to download minecraft resources(all versions)|Where-to-download-minecraft-resources]]
+* [[How to run Minecraft 1.5.2 (applet requirements,properties)|Minecraft-1.5.2-Launcher]]
 === Utilities ===
 * JSON viewer - http://jsonviewer.stack.hu/
