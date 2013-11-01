@@ -46,6 +46,6 @@ Here's a table of all parameters and their values accepted by minecraft applet:
 | fullscreen | Whether to start fullscreen (not sure if this works) | `true` or `false` |  |
 
 ### Add Applet to JFrame and start it
-I'm not going to brag about Java Swing library in this section...
-** I'd like to point out, that before starting, you need to resize your AppletStub to match the JFrame **
+I'm not going to brag about Java Swing library in this section... 
+ ** I'd like to point out, that before starting, you need to resize your AppletStub to match the JFrame**
 After you resized it correctly, nothing should be in your way to start minecraft!
