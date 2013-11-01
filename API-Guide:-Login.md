@@ -10,6 +10,7 @@ Yggdrassil supports 2 types of logging in:
 1. Using password
 2. Using session ID
 Session ID usage is however limited, since session IDs expire through time(idk how long is one session), which is why password login always works and session ID login doesn't. However, for both logins, you need to do the same stuff.
+
     YDLoginService loginService = new YDLoginService();
     loginService.load(Platform.getCurrentPlatform().getWorkingDirectory());
     ISession session = loginService.login(profile);
