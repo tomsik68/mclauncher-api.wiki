@@ -8,6 +8,6 @@ Yggdrassil is newer, so I recommend you use it.
 ### Logging in legacy style
 So legacy login with the API is extremely simple. All you need to do is this:
 
-`LegacyLoginService loginService = new LegacyLoginService();`
+`LegacyLoginService loginService = new LegacyLoginService();
 
-`ISession session = loginService.login(profile);`
+ISession session = loginService.login(profile);`
