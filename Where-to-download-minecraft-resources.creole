@@ -1,13 +1,13 @@
 === Introduction ===
 Minecraft as a game is not just a single JAR file. It also consist of sounds, music & translation files.
-=== Where? ===
-Resources list is located at either {{{http://s3.amazonaws.com/MinecraftResources/}}} or {{{http://s3.amazonaws.com/Minecraft.Resources/}}} . 
+
 === Distinguishing between new & old versions ===
-There are 2 XML resource lists.
-* One of these contains dot({{{.}}}) and the other one doesn't. That one with dot is actually newer. It contains resources for MC versions above 1.6.2. and its <res_dir> is at .minecraft/assets
-* The other one doesn't contain dot({{{.}}}). This one is older, contains resources for MC versions 1.5.2 or older and its <res_dir> is at .minecraft/resources.
+
+Resources list is located at either {{{http://s3.amazonaws.com/MinecraftResources/}}}(older) or {{{http://resources.download.minecraft.net/}}}(newer) . 
+
+Older resource list has <res_dir> at .minecraft/resources and newer at .minecraft/assets
 === Analyzing ===
-It's XML-formatted, so I'll paste a resource entry here:
+Both of them are in the same format, so I'll only work with that format:
 
 
 ----
@@ -37,8 +37,9 @@ This is a directory resource. It tells your launcher to create directory at <res
 <StorageClass>STANDARD</StorageClass>
 </Contents>
 }}}
-This is a file resource. It tells your launcher to download file http://s3.amazonaws.com/MinecraftResources/music/calm1.ogg or http://s3.amazonaws.com/Minecraft.Resources/music/calm1.ogg to <res_dir>/music/calm1.ogg depending on which list you downloaded :)
-
+This is a file resource. It tells your launcher to download file http://s3.amazonaws.com/MinecraftResources/music/calm1.ogg or http://resources.download.minecraft.net/music/calm1.ogg to <res_dir>/music/calm1.ogg depending on which list you downloaded :)
+While downloading files, it's really useful to use the HTTP header option "If-None-Match" and set it to MD5 
+calculated as in [[https://github.com/tomsik68/mclauncher-api/blob/master/src/sk/tomsik68/mclauncher/util/FileUtils.java|FileUtils]]
 
 ----
 
