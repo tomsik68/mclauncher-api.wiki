@@ -13,6 +13,19 @@ Before writing a software, you should think about what it should do. My launcher
 # Features users request
 === Work Ordering ===
 So as we have these features written, we should now tell the order. I chose the easiest order: Do it as we do it while launching minecraft: First, I'll work on login, then remember profile, version list, version install, install libraries, run minecraft, install textures & resources,...
+=== Where's the project right now? ===
+What project? Oh, this one ;)
+
+Here's a little list of what's done:
+* [x] Login
+* [x] Profile Save/Load
+* [x] Download resources
+* [>] Download & install libraries
+* [>] Launching MC
+* [ ] Extract worlds
+* [ ]
+
+
 === Libraries ===
 I can't create the entire launcher on my own, so I'll be using some libraries, which I'll list here:
 * JSON-smart 1.1.1 - A small & fast JSON parsing library - http://code.google.com/p/json-smart/
