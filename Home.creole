@@ -26,6 +26,7 @@ The documentation part is for those who want to know how the API works or rewrit
 API Guides part is for people who are not interested in how the API works, but they want to learn to work with the API. 
 ==== API Guides ====
 ** This is for people who want to create their own launcher **
+
 API Guides are located [[here|API-Guide]]
 ==== Documentation ====
 I'll be documenting these segments of work as I'll work on them, so others will be able to learn from my resources. 
