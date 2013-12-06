@@ -16,15 +16,19 @@ So as we have these features written, we should now tell the order. I chose the 
 === Where's the project right now? ===
 What project? Oh, this one ;)
 
-Here's a little list of what's done:
+Here's a little list of what's done(x = done,> = working on it, everything_else = not even started):
 * [x] Login
 * [x] Profile Save/Load
 * [x] Download resources
 * [>] Download & install libraries
 * [>] Launching MC
+* [>] RAM changer
 * [ ] Extract worlds
-* [ ]
-
+* [ ] Install mods
+* [ ] Install resource packs
+* [ ] DEV console
+* [ ] Ping servers
+* [ ] User-requested features will appear here...
 
 === Libraries ===
 I can't create the entire launcher on my own, so I'll be using some libraries, which I'll list here:
