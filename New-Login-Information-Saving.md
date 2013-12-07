@@ -60,4 +60,24 @@ These are all values you can find in `launcherVisibilityOnGameClose` node descri
 3. "keep the launcher open"
 
 #### Authentication database
+Let's start by JSON example:
 
+    "player-uuid": {
+        "username": "tomsik68@gmail.com",
+        "accessToken": "accessToken",
+        "userid": "user-id",
+        "uuid": "player-uuid",
+        "displayName": "Tomsik68"
+    }
+
+These values are false, they're just made up to complete the example :)
+
+Let's make a table again!(yeah, markdown...). Value type for all these nodes is string, so I'm not putting it down...
+
+|Node name|Description|
+|:-------|:---------|
+|username|Username of mojang/minecraft account|
+|accessToken|Lastly used session ID|
+|userid|Usage unknown, probably mojang account ID|
+|uuid|UUID of player(minecraft-related)|
+|displayName|This is how you see the authentication profile in launcher|
