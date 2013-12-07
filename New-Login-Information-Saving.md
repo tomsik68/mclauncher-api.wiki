@@ -29,8 +29,10 @@ This is first part of the file:
 
 ---
 #### Nodes in the file
-* profiles - Map, where name of profile is mapped against information about that profile
-* selectedProfile - Name of recently selected profile
-* clientToken - UUID generated on first run of the launcher, unique for each machine
-* authenticationDatabase - Stores authentication information(continues below)
+|Node name|Value Type|Description|
+|:-------:|:---------:|:---------|
+|profiles|MAP|Information about profiles|
+|selectedProfile|STRING|Name of recently selected profile|
+|clientToken|STRING|UUID generated on first run of the launcher, unique for each machine|
+|authenticationDatabase - Stores authentication information(continues below)|
 #### Profile properties
