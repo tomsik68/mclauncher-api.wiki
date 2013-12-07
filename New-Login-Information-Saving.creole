@@ -6,24 +6,23 @@ This is my contents of the file. Sensitive values are replaced by blahblahblah.
 {
   "profiles": {
     "(Default)": {
-      "authentication": {
-        "username": "Tomsik68@gmail.com",
-        "accessToken": "blahblahblah",
-        "uuid": "blahblahblah",
-        "displayName": "Tomsik68"
+      "name": "(Default)",
+      "gameDir": "/home/user/.minecraft",
+      "lastVersionId":"1.6.4",
+      "javaDir": "/usr/bin/java",
+      "javaArgs": "-Xmx3G -Xms1G",
+      "resolution": {
+          "width": 1920,
+          "height": 1080
       },
-      "name": "(Default)"
+      "allowedReleaseTypes": ["snapshot","old-beta","old-alpha","release"],
+      "playerUUID":"blahblahblah",
+      "useHopperCrashService": false,
+      "launcherVisibilityOnGameClose":"hide launcher and re-open when game closes"
     }
   },
   "selectedProfile": "(Default)",
   "clientToken": "blahblahblah"
+  "authenticationDatabase": {} // continues below
 }
 }}}
-* selectedProfile = Lastly used profile in the launcher
-* clientToken = UUID of this client. It's unique for every minecraft instance
-* profiles = section that includes all profiles saved in the client
-* authentication = login information about the user
-* name = name of the profile displayed in launcher
-* displayName = Name which is used in-game. Launcher will also use this in the welcome message
-* accessToken = Last session ID. Replacement for password.
-* uuid = Player-unique id.
