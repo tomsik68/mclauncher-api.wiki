@@ -36,3 +36,24 @@ This is first part of the file:
 |clientToken|STRING|UUID generated on first run of the launcher, unique for each machine|
 |authenticationDatabase|MAP|Stores authentication information(continues below)|
 #### Profile properties
+This table describes structure of one profile in `profiles` node.
+|Node name|Value Type|Description|
+|:-------|:---------:|:---------|
+|name|STRING|Name of this profile|
+|gameDir|STRING|Selected minecraft directory|
+|lastVersionId|STRING|Last version played using this profile|
+|javaDir|STRING|Java directory(e.g. C:\Program Files\java\jre\bin)|
+|javaArgs|STRING|Additional arguments for the java process|
+|resolution|MAP|Resolution of minecraft game window (contains nodes `width` and `height`)|
+|allowedReleaseTypes|ARRAY|Versions that can show in the version list(all acceptable values are in the example above)|
+|playerUUID|STRING|UUID of player associated with this profile|
+|useHopperCrashService|BOOLEAN|Whether to report errors to Mojang|
+|launcherVisibilityOnGameClose|STRING|How should launcher behave when you close the game(check below)|
+##### Launcher visibility rules
+These are all values you can find in `launcherVisibilityOnGameClose` node described above:
+1. "hide launcher and re-open when game closes"
+2. "close launcher when game starts"
+3. "keep the launcher open"
+
+#### Authentication database
+
