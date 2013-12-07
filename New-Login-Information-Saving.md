@@ -34,5 +34,5 @@ This is first part of the file:
 |profiles|MAP|Information about profiles|
 |selectedProfile|STRING|Name of recently selected profile|
 |clientToken|STRING|UUID generated on first run of the launcher, unique for each machine|
-|authenticationDatabase - Stores authentication information(continues below)|
+|authenticationDatabase|MAP|Stores authentication information(continues below)|
 #### Profile properties
