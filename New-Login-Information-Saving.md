@@ -35,8 +35,10 @@ This is first part of the file:
 |selectedProfile|STRING|Name of recently selected profile|
 |clientToken|STRING|UUID generated on first run of the launcher, unique for each machine|
 |authenticationDatabase|MAP|Stores authentication information(continues below)|
+
 #### Profile properties
 This table describes structure of one profile in `profiles` node.
+
 |Node name|Value Type|Description|
 |:-------|:---------:|:---------|
 |name|STRING|Name of this profile|
