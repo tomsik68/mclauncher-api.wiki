@@ -30,7 +30,7 @@ This is first part of the file:
 ---
 #### Nodes in the file
 |Node name|Value Type|Description|
-|:-------:|:---------:|:---------|
+|:-------|:---------:|:---------|
 |profiles|MAP|Information about profiles|
 |selectedProfile|STRING|Name of recently selected profile|
 |clientToken|STRING|UUID generated on first run of the launcher, unique for each machine|
