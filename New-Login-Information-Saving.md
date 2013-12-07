@@ -56,8 +56,8 @@ This table describes structure of one profile in `profiles` node.
 
 These are all values you can find in `launcherVisibilityOnGameClose` node described above:
 1. "hide launcher and re-open when game closes"
-2. "close launcher when game starts"
-3. "keep the launcher open"
+1. "close launcher when game starts"
+1. "keep the launcher open"
 
 #### Authentication database
 Let's start by JSON example:
