@@ -53,6 +53,7 @@ Sections currently documented(the sections are sorted depending on which is happ
 * [[Minecraft legacy login(via login.minecraft.net)|Minecraft-legacy-login]]
 * [[New login(Yggdrasil)|New-Minecraft-authentication-a.k.a.-Yggdrasil]]
 * [[Old login information saving|Old-login-info-saving]]
+* [[New login information saving|New-login-information-saving]]
 * [[Working directory location|Working-directory]]
 * [[Where to download minecraft.jar|Where-to-download-minecraft.jar]]
 * [[Where to download minecraft resources(all versions)|Where-to-download-minecraft-resources]]
