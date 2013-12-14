@@ -39,9 +39,15 @@ Djava.library.path=[PATH_TO_NATIVES]
 ```
 ### Now the options
 This table is not final and can change at any time:
-|Property name|Command line|Meaning|Accepted values|Example|
-|:-----------:|:----------:|:------|:--------------|:------|
-|PATH_TO_JAVA|none|Where java is located|File paths valid for your OS|/usr/lib/jvm/java-6-openjdk-amd64/jre/bin/java|
+
+|Property name|Command line option|Meaning|Accepted values|Example|
+|:-----------:|:----------|:-------------------|:--------------|:------|
+|PATH_TO_JAVA|none|Where java is located|File path|/usr/lib/jvm/java-6-openjdk-amd64/jre/bin/java|
 |JAVA_PARAMETERS|none|What you want java to do :)|Whatever java wants|-Xmx1G -Xms1G|
-|PATH_TO_NATIVES|-Djava.library.path=|Where you extracted your natives(.so, .dll)|File paths valid for your OS|/home/username/.minecraft/versions/1.7.4/1.7.4-natives-465710590807496|
-|PATH_TO_LIBRARY|check format above|Where a JAR file is located|File paths valid for your OS|/home/username/.minecraft/libraries/java3d/vecmath/1.3.1/vecmath-1.3.1.jar|
+|PATH_TO_NATIVES|-Djava.library.path=|Where you extracted your natives(.so, .dll)|File path|/home/username/.minecraft/versions/1.7.4/1.7.4-natives-465710590807496|
+|PATH_TO_LIBRARY|check format above|Where a JAR file is located|File path|/home/username/.minecraft/libraries/java3d/vecmath/1.3.1/vecmath-1.3.1.jar|
+|MINECRAFT_MAIN_CLASS|none|Class in minecraft.jar which contains main method|Java class name(received while downloading JAR)|net.minecraft.Minecraft|
+|USER|--username|Player name|Strings|Tomsik68|
+|MC_VERSION|--version|Version of minecraft we're going to play(**TODO:is it used?**)|Strings|1.7.4|
+|GAME_DIRECTORY|--gameDir|Where your .minecraft folder is|File path|/home/username/.minecraft|
+|ASSETS_DIRECTORY|--assetsDir|Where your assets folder is|File path|/home/username/.minecraft/assets|
