@@ -64,7 +64,7 @@ This table is not final and can change at any time(scroll right to see example v
 |ASSETS_INDEX_NAME|--assetsIndex|Which assets index to use(documentation in progress)|Strings|1.7.3, legacy,...|
 |PLAYER_UUID|--uuid|Player's UUID|Strings|5df1asd65f1asd65fas1|
 |SESSION_ID|--accessToken|Session ID(part of authentication)|Strings|as4df6845asdf6as|
-|USER_PROPERTIES|--userProperties|User properties received via Yggdrassil auth|`{"twitch_access_token":["123456789abcdefghijklmnopqrstuvwxyz123456789"]}`|
+|USER_PROPERTIES|--userProperties|User properties received via Yggdrassil auth|JSON object|`{"twitch_access_token":["123456789abcdefghijklmnopqrstuvwxyz123456789"]}`
 |USER_TYPE|--userType|Type of user account|mojang/legacy|mojang|
 
 ### What to do next
