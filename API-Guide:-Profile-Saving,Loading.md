@@ -29,7 +29,6 @@ Loading with YggDrassil is similar:
     YDProfileIO io = new YDProfileIO(new File(mc.getDirectory(),"launcher_profiles.json"));
     IProfile[] profiles = null;
     try {
-        io.write(new IProfile[] { profile });
         profiles = io.read();
     } catch (Exception e) {
         e.printStackTrace();
