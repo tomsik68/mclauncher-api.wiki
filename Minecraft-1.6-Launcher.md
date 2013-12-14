@@ -1,7 +1,17 @@
 ### Introduction
 Minecraft 1.6 Launcher doesn't have to do as much as the older launcher, but it has more options, which is why it took me so long to reverse-engineer it.
-### What I know
-I'm not familiar with the entire launching process, but I've managed to capture the starting minecraft command(again, sensitive values are replaced). This command was actually tested on my Linux system, so if you manually extract natives to `/home/username/.minecraft/versions/1.7.4/1.7.4-natives-465710590807496` you can run minecraft with this:
+### Launching process outline
+This section briefly describes what to do:
+1. Check what libraries you need(you should have them downloaded by now).
+2. You need version you want to play.
+3. You must be logged in and have ISession obtained.
+4. Before every launch, you must not forget to extract natives somewhere. The directory where you extracted them is called [NATIVES_DIR]
+5. Build the command as described on this page and run it. This will launch the game.
+
+### Let's build the command line...
+Minecraft can now be launched without java programming knowledge. This means you can create launcher in any programming language you wish! The only thing you need to do is to build extremely long command and run it :), so let's get into it.
+
+I've managed to capture the starting minecraft command(again, sensitive values are replaced). This command was actually tested on my Linux system, so if you manually extract natives to `/home/username/.minecraft/versions/1.7.4/1.7.4-natives-465710590807496` you can run minecraft with this:
 ```
 /usr/lib/jvm/java-6-openjdk-amd64/jre/bin/java 
 -Xmx1G 
@@ -19,7 +29,7 @@ I'm not familiar with the entire launching process, but I've managed to capture 
 --userProperties {"twitch_access_token":["123456789123456789123456789"]} 
 --userType mojang
 ```
-#### Understanding the command
+### Understanding the command
 From what I understood, generalization of the command is as follows:
 ```
 [PATH_TO_JAVA]/java 
@@ -56,3 +66,7 @@ This table is not final and can change at any time(scroll right to see example v
 |SESSION_ID|--accessToken|Session ID(part of authentication)|Strings|as4df6845asdf6as|
 |USER_PROPERTIES|--userProperties|User properties received via Yggdrassil auth|`{"twitch_access_token":["123456789abcdefghijklmnopqrstuvwxyz123456789"]}`|
 |USER_TYPE|--userType|Type of user account|mojang/legacy|mojang|
+
+### What to do next
+Just run the command. Be it in java using `ProcessBuilder`, in python using `subprocess` or in Visual Basic using `Shell`, it'll always work.
+This is really where Launcher's work ends. Minecraft should be running after this step. Tip: If you want a little neat console window, all you need to do is to read from the process. However, you need to lookup your language tutorial to do this, as I only know how to do that in java :)
