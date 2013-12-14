@@ -38,7 +38,7 @@ Djava.library.path=[PATH_TO_NATIVES]
 --userType [USER_TYPE]
 ```
 ### Now the options
-This table is not final and can change at any time:
+This table is not final and can change at any time(scroll right to see example values):
 
 |Property name|Command line option|Meaning|Accepted values|Example|
 |:-----------:|:----------|:-------------------|:--------------|:------|
@@ -48,7 +48,7 @@ This table is not final and can change at any time:
 |PATH_TO_LIBRARY|check format above|Where a JAR file is located|File path|/home/username/.minecraft/libraries/java3d/vecmath/1.3.1/vecmath-1.3.1.jar|
 |MINECRAFT_MAIN_CLASS|none|Class in minecraft.jar which contains main method|Java class name(received while downloading JAR)|net.minecraft.Minecraft|
 |USER|--username|Player name|Strings|Tomsik68|
-|MC_VERSION|--version|Version of minecraft we're going to play(**TODO:is it used?**)|Strings|1.7.4|
+|MC_VERSION|--version|Version of minecraft we're going to play(*TODO:is it used?*)|Strings|1.7.4|
 |GAME_DIRECTORY|--gameDir|Where your .minecraft folder is|File path|/home/username/.minecraft|
 |ASSETS_DIRECTORY|--assetsDir|Where your assets folder is|File path|/home/username/.minecraft/assets|
 |ASSETS_INDEX_NAME|--assetsIndex|Which assets index to use(documentation in progress)|Strings|1.7.3, legacy,...|
