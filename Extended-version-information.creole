@@ -183,7 +183,7 @@ This tells you which arguments need to be passed to minecraft while launching. T
 }}}
 This tells us which launcher version we need to parse the JSON file properly.
 
----
+----
 
 {{{
     "assets": "1.7.3"
@@ -191,7 +191,7 @@ This tells us which launcher version we need to parse the JSON file properly.
 
 This is discussed on other page - https://github.com/tomsik68/mclauncher-api/wiki/Minecraft-1.6-resources
 
----
+----
 
 
 {{{
