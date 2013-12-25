@@ -31,7 +31,7 @@ This is a directory resource. It tells your launcher to create directory at <res
 <StorageClass>STANDARD</StorageClass>
 </Contents>
 }}}
-This is a file resource. It tells your launcher to download file `http://s3.amazonaws.com/MinecraftResources/music/calm1.ogg`    to    `<res_dir>/music/calm1.ogg` depending on which list you downloaded :)
+This is a file resource. It tells your launcher to download file {{{http://s3.amazonaws.com/MinecraftResources/music/calm1.ogg}}}    to    {{{<res_dir>/music/calm1.ogg}}} depending on which list you downloaded :)
 While downloading files, it's really useful to use the HTTP header option "If-None-Match" and set it to MD5 
 calculated as in https://github.com/tomsik68/mclauncher-api/blob/master/src/sk/tomsik68/mclauncher/util/FileUtils.java#L91   . This will prevent already downloaded files from being downloaded.
 
