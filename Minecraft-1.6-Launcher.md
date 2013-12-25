@@ -2,6 +2,7 @@
 Minecraft 1.6 Launcher doesn't have to do as much as the older launcher, but it has more options, which is why it took me so long to reverse-engineer it.
 ### Launching process outline
 This section briefly describes what to do:
+
 1. Check what libraries you need(you should have them downloaded by now).
 2. You need version you want to play.
 3. You must be logged in and have ISession obtained.
