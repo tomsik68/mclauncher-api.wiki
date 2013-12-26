@@ -34,7 +34,15 @@ Parsing index is quite easy. All it contains is bunch of objects(I'm not pasting
 `http://resources.download.minecraft.net/92/92750c5f93c312ba9ab413d546f32190c56d6f1f`. 
 Generalized, you build the URL by starting it with `http://resources.download.minecraft.net/` then, you append first 2 characters from hash and then the whole hash: `http://resources.download.minecraft.net/<HASH_FIRST2>/<HASH>` . So this is the URL you need to download. The URL is only downloaded if there's no local file or local file has different size than the online one.
 
-Objects are then downloaded to `.minecraft/assets/objects/<HASH_FIRST2>/<HASH>`. So our icons/icon_32x32.png would be downloaded to `minecraft/assets/objects/92/92750c5f93c312ba9ab413d546f32190c56d6f1f`. The file is just the hash, nothing else. It doesn't use any extension.
+Objects are then downloaded to `.minecraft/assets/objects/<HASH_FIRST2>/<HASH>`. So our icons/icon_32x32.png would be downloaded to `.minecraft/assets/objects/92/92750c5f93c312ba9ab413d546f32190c56d6f1f`. The file is just the hash, nothing else. It doesn't use any extension.
 
 ### Virtual Indexes
-So that was regular index. However, there are also virtual indexes which are handled quite differently. The mostly used virtual index is legacy. This'll be finished later, I must play starbound.
+So that was regular index. However, there are also virtual indexes which are handled quite differently. The mostly used virtual index is legacy. Base directory for virtual assets is `.minecraft/assets/virtual/<INDEX_NAME>/`.
+If you get an object like this one:
+```
+icons/icon_16x16.png: {
+      hash: "bdf48ef6b5d0d23bbb02e17d04865216179f510a",
+      size: 3665
+    }
+```
+It should be downloaded to `.minecraft/assets/virtual/<INDEX_NAME>/icons/icon_16x16.png`. The download URL is the same as previous.
