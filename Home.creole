@@ -19,10 +19,10 @@ What project? Oh, this one ;)
 Here's a little list of what's done(x = done,> = working on it, everything_else = not even started):
 * [x] Login
 * [x] Profile Save/Load
-* [x] Download resources
-* [>] Download & install libraries
+* [>] Download resources
+* [x] Download & install libraries
 * [>] Launching MC
-* [>] RAM changer
+* [x] RAM changer
 * [ ] Extract worlds
 * [ ] Install mods
 * [ ] Install resource packs
@@ -56,8 +56,11 @@ Sections currently documented(the sections are sorted depending on which is happ
 * [[New login information saving|New-login-information-saving]]
 * [[Working directory location|Working-directory]]
 * [[Where to download minecraft.jar|Where-to-download-minecraft.jar]]
-* [[Where to download minecraft resources(1.5.2)|Where-to-download-minecraft-resources]]
+* [[Minecraft 1.5.2 resources|Where-to-download-minecraft-resources]]
+* [[Minecraft 1.6+ resources|Minecraft-1.6-resources]]
 * [[How to run Minecraft 1.5.2 (applet requirements,properties)|Minecraft-1.5.2-Launcher]]
+* [[How to run Minecraft 1.6|Minecraft-1.6-Launcher]]
+
 === Utilities ===
 * JSON viewer - http://jsonviewer.stack.hu/
 === Are you smarter? ===
