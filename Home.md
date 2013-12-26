@@ -1,51 +1,54 @@
-=== Introduction ===
+### Introduction
 So you want to write your own launcher, huh? Then you're on the right place. Let me introduce myself first. My name is Tomsik68 and I'll be your guide on this journey.
 Before writing a software, you should think about what it should do. My launcher should include the following:
-# Login to minecraft services
-# Change minecraft versions
-# Automatically extract worlds(ZIPs,RARs)
-# Automatically install texture packs & resource packs
-# Install mods
-# Ping minecraft servers
-# Change RAM for minecraft
-# Game console for developers
-# Run minecraft :)
-# Features users request
-=== Work Ordering ===
+- Login to minecraft services
+- Change minecraft versions
+- Automatically extract worlds(ZIPs,RARs)
+- Automatically install texture packs & resource packs
+- Install mods
+- Ping minecraft servers
+- Change RAM for minecraft
+- Game console for developers
+- Run minecraft :)
+- Features users request
+
+### Work Ordering
 So as we have these features written, we should now tell the order. I chose the easiest order: Do it as we do it while launching minecraft: First, I'll work on login, then remember profile, version list, version install, install libraries, run minecraft, install textures & resources,...
-=== Where's the project right now? ===
+
+### Where's the project right now?
 What project? Oh, this one ;)
 
 Here's a little list of what's done(x = done,> = working on it, everything_else = not even started):
-* [x] Login
-* [x] Profile Save/Load
-* [>] Download resources
-* [x] Download & install libraries
-* [>] Launching MC
-* [x] RAM changer
-* [ ] Extract worlds
-* [ ] Install mods
-* [ ] Install resource packs
-* [ ] DEV console
-* [ ] Ping servers
-* [ ] User-requested features will appear here...
+- [x] Login
+- [x] Profile Save/Load
+- [>] Download resources
+- [x] Download & install libraries
+- [>] Launching MC
+- [x] RAM changer
+- [ ] Extract worlds
+- [ ] Install mods
+- [ ] Install resource packs
+- [ ] DEV console
+- [ ] Ping servers
+- [ ] User-requested features will appear here...
 
-=== Libraries ===
+### Libraries
 I can't create the entire launcher on my own, so I'll be using some libraries, which I'll list here:
-* JSON-smart 1.1.1 - A small & fast JSON parsing library - http://code.google.com/p/json-smart/
-* JOptSimple 4.5 - Command line argument parsing library - http://pholser.github.io/jopt-simple/
-* NBTLib - My own library for manipulating NBT stuff (currently not public, working on public release)
-=== WIKI organization ===
+- JSON-smart 1.1.1 - A small & fast JSON parsing library - http://code.google.com/p/json-smart/
+- JOptSimple 4.5 - Command line argument parsing library - http://pholser.github.io/jopt-simple/
+- NBTLib - My own library for manipulating NBT stuff (currently not public, working on public release)
+
+### WIKI organization
 This wiki is split up into 2 parts: Documentation and API Guides.
 
 The documentation part is for those who want to know how the API works or rewrite it to a different language. I basically reverse-engineered the minecraft launcher and wrote that.
 
 API Guides part is for people who are not interested in how the API works, but they want to learn to work with the API. 
-==== API Guides ====
-** This is for people who want to create their own launcher **
+### API Guides
+**This is for people who want to create their own launcher**
 
 API Guides are located [[here|API-Guide]]
-==== Documentation ====
+### Documentation 
 I'll be documenting these segments of work as I'll work on them, so others will be able to learn from my resources. 
 
 Sections currently documented(the sections are sorted depending on which is happening first in the launcher):
@@ -61,7 +64,7 @@ Sections currently documented(the sections are sorted depending on which is happ
 * [[How to run Minecraft 1.5.2 (applet requirements,properties)|Minecraft-1.5.2-Launcher]]
 * [[How to run Minecraft 1.6|Minecraft-1.6-Launcher]]
 
-=== Utilities ===
+### Utilities
 * JSON viewer - http://jsonviewer.stack.hu/
-=== Are you smarter? ===
+### Are you smarter?
 If you know more, you can feel free to fork the repo and add your own knowledges to wiki or improve on the code. After that, you can even pull-request the changes and I'll most likely accept them :)
