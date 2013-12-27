@@ -1,14 +1,14 @@
-=== More information about one version ===
+### More information about one version
 As this source is the trickiest one, you need to download a JSON file for every minecraft version and keep it. That's because you may need additional libraries for the version and stuff like that.
 This is where you find information about our 1.7.3 release:
 http://s3.amazonaws.com/Minecraft.Download/versions/1.7.3/1.7.3.json
-Again, generalized: {{{http://s3.amazonaws.com/Minecraft.Download/versions/<VERSION>/<VERSION>.json}}}
+Again, generalized: `http://s3.amazonaws.com/Minecraft.Download/versions/<VERSION>/<VERSION>.json`
 
 ----
 
-==== More JSON ====
+#### More JSON
 This are the contents of version information JSON file:
-{{{
+```
 {
   id: "1.7.3",
   time: "2013-12-06T14:55:34+01:00",
@@ -156,45 +156,49 @@ This are the contents of version information JSON file:
   ],
   mainClass: "net.minecraft.client.main.Main"
 }
-}}}
-==== Step-by-step analysis ====
-{{{
+```
+
+#### Step-by-step analysis
+
+```
   id: "1.7.3",
   time: "2013-12-06T14:55:34+01:00",
   releaseTime: "2013-12-06T14:55:34+01:00",
   type: "release",
-}}}
-We already know these, right?
+```
+
+We already know these from the version list description page, right?
 
 
 ----
 
 
-{{{
+```
   minecraftArguments: "--username ${auth_player_name} --version ${version_name} --gameDir ${game_directory} --assetsDir ${assets_root} --assetIndex ${assets_index_name} --uuid ${auth_uuid} --accessToken ${auth_access_token} --userProperties ${user_properties}",
-}}}
+```
 This tells you which arguments need to be passed to minecraft while launching. These arguments are discussed on page [[https://github.com/tomsik68/mclauncher-api/wiki/Minecraft-1.6-Launcher|Minecraft 1.6 Launcher]]
 
 ----
 
 
-{{{
+```
     "minimumLauncherVersion": 12
-}}}
+```
+
 This tells us which launcher version we need to parse the JSON file properly.
 
 ----
 
-{{{
+```
     "assets": "1.7.3"
-}}}
+```
 
 This is discussed on other page - https://github.com/tomsik68/mclauncher-api/wiki/Minecraft-1.6-resources
 
 ----
 
 
-{{{
+```
     {
       "name": "net.java.jinput:jinput-platform:2.0.5",
       "natives": {
@@ -208,7 +212,7 @@ This is discussed on other page - https://github.com/tomsik68/mclauncher-api/wik
         ]
       }
     }
-}}}
+```
 This is a library entry.
 * name = Name of the library. This is more ID than name, because it's later used to create an URL for the library download.
 * natives = Name of archives which include natives for different OSs.
@@ -218,15 +222,16 @@ This is a library entry.
 ----
 
 
-{{{
+```
     "mainClass": "net.minecraft.client.main.Main",
-}}}
+```
+
 This is the class in minecraft.jar that contains main method.
 
 
 ----
 
-{{{
+```
   "rules": [
     {
       "action": "allow"
@@ -240,5 +245,6 @@ This is the class in minecraft.jar that contains main method.
     }
   ],
   "incompatibilityReason": "There is a bug in LWJGL which makes it incompatible with OSX 10.5.8. Please go to New Profile and use 1.5.2 for now. Sorry!"
-}}}
+```
+
 These rules probably tell the launcher which OSs have problems with the minecraft version. //TODO needs better description...
