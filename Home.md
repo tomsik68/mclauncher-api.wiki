@@ -25,10 +25,6 @@ Here's a little list of what's done(x = done,> = working on it, everything_else 
 - [x] Download & install libraries
 - [>] Launching MC
 - [x] RAM changer
-- [ ] Extract worlds
-- [ ] Install mods
-- [ ] Install resource packs
-- [ ] DEV console
 - [ ] Ping servers
 - [ ] User-requested features will appear here...
 
