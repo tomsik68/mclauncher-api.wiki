@@ -12,11 +12,12 @@ Before writing a software, you should think about what it should do. My launcher
 - Run minecraft :)
 - Features users request
 
+MCLauncher-API will not help you with most of tasks around launching minecraft.
+
 ### Work Ordering
 So as we have these features written, we should now tell the order. I chose the easiest order: Do it as we do it while launching minecraft: First, I'll work on login, then remember profile, version list, version install, install libraries, run minecraft, install textures & resources,...
 
 ### Where's the project right now?
-What project? Oh, this one ;)
 
 Here's a little list of what's done(x = done,> = working on it, everything_else = not even started):
 - [x] Login
@@ -27,6 +28,13 @@ Here's a little list of what's done(x = done,> = working on it, everything_else 
 - [x] RAM changer
 - [ ] Ping servers
 - [ ] User-requested features will appear here...
+
+#### What can it do right now?
+
+- Login legacy + yggdrassil
+- Check version lists
+- Download MC 1.5 and 1.6+ along with resources and libraries
+- Launch MC 1.5
 
 ### Libraries
 I can't create the entire launcher on my own, so I'll be using some libraries, which I'll list here:
