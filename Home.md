@@ -22,12 +22,14 @@ So as we have these features written, we should now tell the order. I chose the 
 Here's a little list of what's done(x = done,> = working on it, everything_else = not even started):
 - [x] Login
 - [x] Profile Save/Load
-- [>] Download resources
+- [x] Download resources
 - [x] Download & install libraries
 - [>] Launching MC
 - [x] RAM changer
 - [ ] Ping servers
 - [ ] User-requested features will appear here...
+
+You may have noticed some features had gone away, but that's because this project was few months ago an attempt to create a launcher. Then, I realized I need more than one launcher, so I changed it to an API and began documenting. It's really fun though :)
 
 #### What can it do right now?
 
