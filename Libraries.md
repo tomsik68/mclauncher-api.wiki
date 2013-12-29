@@ -25,3 +25,27 @@ Base URL for libraries is `https://libraries.minecraft.net/`. When you append yo
 Now where do you save JAR? Well, nicely enough, libraries are saved in `.minecraft/libraries/<libraryPath>`.
 
 **Don't forget to replace `/` by file path separator of your OS (`\` on windows, `/` on Linux, `/` on Mac)**
+
+### Natives
+Natives are OS-specific files which need to be downloaded along with libraries. Mojang made it really easy, so let's take a quick look at how to download them:
+
+LibraryPath in this case changes, so that library name also contains `-<PLATFORM>`. So if we take a library like jinput-platform:
+```
+    {
+      "name": "net.java.jinput:jinput-platform:2.0.5",
+      "natives": {
+        "linux": "natives-linux",
+        "windows": "natives-windows",
+        "osx": "natives-osx"
+      },
+      "extract": {
+        "exclude": [
+          "META-INF/"
+        ]
+      }
+    }
+```
+
+Its library would be `net/java/jinput/jinput-platform/2.0.5/jinput-platform-2.0.5.jar`. However, as it contains the "natives" section, libraryPath will be modified. To modify it, you need to look up your OS in "natives" section to get the string. For example, I'm on linux, so my PLATFORM_STRING would be "natives-linux" *it's NOT generalizable, you must load it from JSON, because official launcher does that.*
+
+Instead of `jinput-platform-2.0.5.jar`, there'll be `jinput-platform-2.0.5-<PLATFORM_STRING>`. So the full library path will be: `net/java/jinput/jinput-platform/2.0.5/jinput-platform-2.0.5-<PLATFORM_STRING>.jar`. Windows users download `net/java/jinput/jinput-platform/2.0.5/jinput-platform-2.0.5-natives-windows.jar`, linux users download `net/java/jinput/jinput-platform/2.0.5/jinput-platform-2.0.5-natives-linux.jar` and mac users `net/java/jinput/jinput-platform/2.0.5/jinput-platform-2.0.5-natives-osx.jar`.
