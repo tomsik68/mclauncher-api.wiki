@@ -50,4 +50,6 @@ Its library would be `net/java/jinput/jinput-platform/2.0.5/jinput-platform-2.0.
 
 Instead of `jinput-platform-2.0.5.jar`, there'll be `jinput-platform-2.0.5-<PLATFORM_STRING>`. So the full library path will be: `net/java/jinput/jinput-platform/2.0.5/jinput-platform-2.0.5-<PLATFORM_STRING>.jar`. 
 
-Windows users download `net/java/jinput/jinput-platform/2.0.5/jinput-platform-2.0.5-natives-windows.jar`, linux users download `net/java/jinput/jinput-platform/2.0.5/jinput-platform-2.0.5-natives-linux.jar` and mac users `net/java/jinput/jinput-platform/2.0.5/jinput-platform-2.0.5-natives-osx.jar`.
+Windows users download `net/java/jinput/jinput-platform/2.0.5/jinput-platform-2.0.5-natives-windows.jar`,   
+ linux users download `net/java/jinput/jinput-platform/2.0.5/jinput-platform-2.0.5-natives-linux.jar`   
+and mac users `net/java/jinput/jinput-platform/2.0.5/jinput-platform-2.0.5-natives-osx.jar`.
