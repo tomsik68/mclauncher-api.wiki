@@ -23,4 +23,5 @@ Consider this name: `net.java.jinput:jinput:2.0.5`. To create a path from the na
 Base URL for libraries is `https://libraries.minecraft.net/`. When you append your libraryPath to this, you will get a nice file download of the JAR! 
 
 Now where do you save JAR? Well, nicely enough, libraries are saved in `.minecraft/libraries/<libraryPath>`.
- **Don't forget to replace `/` by file path separator of your OS (`\` on windows, `/` on Linux, `/` on Mac)**
+
+**Don't forget to replace `/` by file path separator of your OS (`\` on windows, `/` on Linux, `/` on Mac)**
