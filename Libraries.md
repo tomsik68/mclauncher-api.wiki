@@ -50,6 +50,8 @@ Its library would be `net/java/jinput/jinput-platform/2.0.5/jinput-platform-2.0.
 
 Instead of `jinput-platform-2.0.5.jar`, there'll be `jinput-platform-2.0.5-<PLATFORM_STRING>`. So the full library path will be: `net/java/jinput/jinput-platform/2.0.5/jinput-platform-2.0.5-<PLATFORM_STRING>.jar`. 
 
-Windows users download `net/java/jinput/jinput-platform/2.0.5/jinput-platform-2.0.5-natives-windows.jar`,   
- linux users download `net/java/jinput/jinput-platform/2.0.5/jinput-platform-2.0.5-natives-linux.jar`   
+Windows users use `net/java/jinput/jinput-platform/2.0.5/jinput-platform-2.0.5-natives-windows.jar`,   
+ linux users use  `net/java/jinput/jinput-platform/2.0.5/jinput-platform-2.0.5-natives-linux.jar`   
 and mac users `net/java/jinput/jinput-platform/2.0.5/jinput-platform-2.0.5-natives-osx.jar`.
+
+Minecraft launcher also does the job of extracting natives somewhere, but I need to do more research, as even I don't know how to do that. So please sit back, code your launchers and I'll find this out for you :)
