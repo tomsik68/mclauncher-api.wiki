@@ -16,8 +16,12 @@ Session ID usage is however limited, since session IDs expire through time(idk h
     YDLoginService loginService = new YDLoginService();
     loginService.load(Platform.getCurrentPlatform().getWorkingDirectory());
     ISession session = loginService.login(profile);
+    
 
-You should try to perform session ID login first, because it's faster and if it fails, you can do password login. The type of login depends on type of your `profile` variable. For LegacyProfile, YDLoginSystem will always do password login and for YDProfile, YDLoginSystem will always do session ID login. If you want to do password based login say from data from a text field, you need to create a LegacyProfile with that username and password and then pass the profile to `YDLoginService.login` method.
+You should try to perform session ID login first, because it's faster and if it fails, you can do password login. The type of login depends on type of your `profile` variable. For LegacyProfile, YDLoginSystem will always do password login and for YDProfile, YDLoginSystem will always do session ID login. If you want to do password based login say from data from a text field, you need to create a LegacyProfile with that username and password and then pass the profile to `YDLoginService.login` method. 
+
+Also, if you loaded the profile from a file, you will want to overwrite your file with the profile you passed into the login method. That's because your new session ID will be used for next login.
+
 ### Logging in legacy style
 Legacy login with the API is extremely simple. All you need to do is this:
 
