@@ -8,6 +8,8 @@ Normal launcher that is similar to old legacy launcher. In the future, it'll sup
 
 Link: https://github.com/Podshot/Minecraft-Launcher
 
+====================
+
 ### OneClickMC
 
 **Warning: This launcher is still under development, so it may contain bugs**
