@@ -78,4 +78,4 @@ Sections currently documented(the sections are sorted depending on which is happ
 If you know more, you can feel free to fork the repo and add your own knowledges to wiki or improve on the code. After that, you can even pull-request the changes and I'll most likely accept them :)
 
 ## Launcher List 
-API has been around for short time, but it's already possible to write a working launcher using it! If you're looking for launchers created with this, look at our [[Launcher List Page|Launchers-List]]
+API has been around for short time, but it's already possible to write a working launcher using it! If you're looking for launchers created with this, look at our [[Launcher List Page|Launcher-List]]
