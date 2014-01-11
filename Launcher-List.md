@@ -1,5 +1,8 @@
 =========
 
+**If you create a launcher, you can write me an e-mail to tomsik68@gmail.com and I can add it here :)
+Your launcher doesn't have to be perfect to be added, the goal of this page is to provide people with as many launchers as possible :)**
+
 ### Podshot's Launcher
 
 **Warning: This launcher is still under development, so it may contain bugs**
