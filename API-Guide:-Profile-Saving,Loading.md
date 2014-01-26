@@ -9,9 +9,7 @@ I recommend you do it this way: Search for file from old launcher. If it's there
 ### Loading
 If someone installs your launcher, I assume they've got their vanilla minecraft launcher file there, so you can load it with just this code:
 
-        // you may have one static LegacyProfileIO instance...
-        IMinecraftInstance mc; // you need to provide minecraft instance...
-        IProfileIO io = new LegacyProfileIO(new File(mc.getDirectory(), "lastlogin"));
+        IProfileIO io = new LegacyProfileIO(new File(Platform.getCurrentPlatform().getWorkingDirectory().getAbsolutePath()));
         IProfile[] profiles = null;
         try {
             profiles = io.read();
@@ -25,8 +23,7 @@ That's it! You can now continue working with array `profiles`. It's worth to men
 
 Loading with YggDrassil is similar:
 
-    IMinecraftInstance mc;  // you need to provide minecraft instance...
-    YDProfileIO io = new YDProfileIO(new File(mc.getDirectory(),"launcher_profiles.json"));
+    YDProfileIO io = new YDProfileIO(new File(Platform.getCurrentPlatform().getWorkingDirectory().getAbsolutePath()));
     IProfile[] profiles = null;
     try {
         profiles = io.read();
@@ -42,8 +39,7 @@ It's worth to save users' login details, so they don't have to enter them everyt
 I recommend you use the new Yggdrassil system to save the login details. The legacy way has already been hacked, so I'm considering it deprecated and I'll not document the way to save them that way...
 Here it comes, the Yggdrassil way:
 
-    IMinecraftInstance mc;  // you need to provide minecraft instance...
-    YDProfileIO io = new YDProfileIO(new File(mc.getDirectory(),"launcher_profiles.json"));
+    YDProfileIO io = new YDProfileIO(new File(Platform.getCurrentPlatform().getWorkingDirectory().getAbsolutePath()));
     IProfile[] profiles; // you need to provide an array of profiles 
     try {
         io.write(profiles);
