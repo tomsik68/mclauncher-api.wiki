@@ -1,10 +1,10 @@
-=== Introduction
+### Introduction
 
 With release of snapshot 14w06, I noticed, that grumm tweeted about technical changelog. It might be a cool feature for your launcher if it's aimed for advanced users/programmers.
 
 You can find the changelog at http://s3.amazonaws.com/Minecraft.Download/blocknotes.txt
 
-=== Stating the obvious
+### Stating the obvious
 
 I don't think you need help with that format, but I'm going to write it anyways, as I've got nothing else to do.
 
