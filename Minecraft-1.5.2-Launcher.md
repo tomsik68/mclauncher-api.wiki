@@ -36,13 +36,13 @@ Here's a table of all parameters and their values accepted by minecraft applet:
 | Parameter Name | Description    |Acceptable Values|Required |
 | :------------- | :--------------|:--------------: |:----: |
 | username | Player name, player should be logged in(can be changed as you wish)|all strings < 32 chars|x|
-| sessionid | Session ID - sort of password, but not password | 6531asdf651asdf654685asd4f | x |
+| sessionid | Session ID - sort of password, but not password | random strings | x |
 | downloadticket | This isn't used anymore, always has value 'deprecated' | deprecated | x |
-| latestversion | Old way to tell launcher, that there's an update available(actually downloaded from the internet while logging in legacy way) | 123456789 | x |
+| latestversion | Old way to tell launcher, that there's an update available(actually downloaded from the internet while logging in legacy way) | unix timestamps | x |
 | stand-alone | Whether to display the 'Quit' button in main menu | `true` or `false` |  |
 | demo | If this is a demo. | `true` or `false` | |
 | server | Server IP to play on. If this is specified, mc will connect to the server | IPv4 addresses, 127.0.0.1 etc | |
-| port | Port of server to play on. | 0 - 65535 | Only if `server` is set |
+| port | Port of server to play on. | port number | Only if `server` is set |
 | fullscreen | Whether to start fullscreen (not sure if this works) | `true` or `false` |  |
 
 ### Add Applet to JFrame and start it
