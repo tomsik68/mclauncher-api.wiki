@@ -12,7 +12,7 @@ Before writing a software, you should think about what it should do. My launcher
 - Run minecraft :)
 - Features users request
 
-MCLauncher-API will not help you with most of tasks around launching minecraft.
+MCLauncher-API will try to help you with most of tasks around launching minecraft.
 
 ### Work Ordering
 So as we have these features written, we should now tell the order. I chose the easiest order: Do it as we do it while launching minecraft: First, I'll work on login, then remember profile, version list, version install, install libraries, run minecraft, install textures & resources,...
@@ -26,7 +26,7 @@ Here's a little list of what's done(x = done,> = working on it, everything_else 
 - [x] Download & install libraries
 - [x] Launching MC
 - [x] RAM changer
-- [ ] Ping servers
+- [>] Ping servers
 - [ ] User-requested features will appear here...
 
 You may have noticed some features had gone away, but that's because this project was few months ago an attempt to create a launcher. Then, I realized I need more than one launcher, so I changed it to an API and began documenting. It's really fun though :)
@@ -43,7 +43,7 @@ You may have noticed some features had gone away, but that's because this projec
 I can't create the entire launcher on my own, so I'll be using some libraries, which I'll list here:
 - JSON-smart 1.1.1 - A small & fast JSON parsing library - http://code.google.com/p/json-smart/
 - JOptSimple 4.5 - Command line argument parsing library - http://pholser.github.io/jopt-simple/
-- NBTLib - My own library for manipulating NBT stuff (currently not public, working on public release)
+- Probably jNBT for NBT stuff?
 
 ### WIKI organization
 This wiki is split up into 2 parts: Documentation and API Guides.
