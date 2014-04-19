@@ -53,5 +53,6 @@ Instead of `jinput-platform-2.0.5.jar`, there'll be `jinput-platform-2.0.5-<PLAT
 Windows users use `net/java/jinput/jinput-platform/2.0.5/jinput-platform-2.0.5-natives-windows.jar`,   
  linux users use  `net/java/jinput/jinput-platform/2.0.5/jinput-platform-2.0.5-natives-linux.jar`   
 and mac users `net/java/jinput/jinput-platform/2.0.5/jinput-platform-2.0.5-natives-osx.jar`.
+__Please note, that PLATFORM_STRINGs sometimes contain a required parameter `${arch}`. You need to change that to either `32` or `64` depending on your system's architecture.__
 
 Minecraft launcher also does the job of extracting natives somewhere, but I need to do more research, as even I don't know how to do that. So please sit back, code your launchers and I'll find this out for you :)
