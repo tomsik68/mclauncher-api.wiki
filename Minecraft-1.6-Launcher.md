@@ -47,6 +47,8 @@ Djava.library.path=[PATH_TO_NATIVES]
 --accessToken [SESSION_ID]
 --userProperties [USER_PROPERTIES]
 --userType [USER_TYPE]
+--server [SERVER_IP]
+--port [SERVER_PORT]
 ```
 ### Now the options
 This table is not final and can change at any time(scroll right to see example values):
@@ -67,6 +69,8 @@ This table is not final and can change at any time(scroll right to see example v
 |SESSION_ID|--accessToken|Session ID(part of authentication)|Strings|as4df6845asdf6as|
 |USER_PROPERTIES|--userProperties|User properties received via Yggdrassil auth|JSON object|`{"twitch_access_token":["123456789abcdefghijklmnopqrstuvwxyz123456789"]}`
 |USER_TYPE|--userType|Type of user account|mojang/legacy|mojang|
+|SERVER_IP|--server|IP Adress of server to connect to (Optional)|IP adresses|127.0.0.1|
+|SERVER_PORT|--port|Port of server to connect to(only if server is specified)|Port numbers|25565|
 
 ### What to do next
 Just run the command. Be it in java using `ProcessBuilder`, in python using `subprocess` or in Visual Basic using `Shell`, it'll always work.
