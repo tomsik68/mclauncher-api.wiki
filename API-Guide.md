@@ -10,6 +10,10 @@ Before you write a minecraft launcher, you should know briefly how the launching
 
 Of course, there are also variations of this progress, which allow pinging known servers, connecting to them, but these are for experienced developers, who know where to put it :)
 
+### Before you start
+
+Before you start coding, you may want to look at page [Including API in your projects](https://github.com/tomsik68/mclauncher-api/wiki/Including-API-in-your-projects), which contains useful information about how to add API as a library to your java project, what it requires and so on.
+
 ### Guides
 Guides are sorted in order of difficulty and how you should do these things...
 
