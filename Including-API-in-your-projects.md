@@ -1,4 +1,4 @@
-This page is going to describe, how to include MCLauncherAPI in your projects.
+This page describes how to include MCLauncherAPI in your projects.
 
 ### Stable version
 
