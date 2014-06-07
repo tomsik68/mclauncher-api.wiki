@@ -1,4 +1,4 @@
-This page describes how to include MCLauncherAPI in your projects.
+This page describes how to include MCLauncherAPI in your projects. MCLauncherAPI targets Java6, but it should work also on higher versions.
 
 ### Stable version
 
