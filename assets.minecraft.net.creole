@@ -89,3 +89,6 @@ A strategy I use to find minecraft version in the XML mess is, that I check if t
 === Download the jar! ===
 Finally, as we parsed the XML we can now download a JAR. Suppose we found a version with this key: {{{11w47a/minecraft.jar}}}. If we want to download it, all we have to do is to prefix it with {{{http://assets.minecraft.net/}}}. So the final URL for downloading is: {{{http://assets.minecraft.net/11w47a/minecraft.jar}}} You can try it, it actually works
 http://assets.minecraft.net/11w47a/minecraft.jar
+
+=== Download LWJGL ===
+These minecraft versions require you to download & extract LWJGL 2.9.0 (http://sourceforge.net/projects/java-game-lib/files/Official%20Releases/LWJGL%202.9.0/lwjgl-docs-2.9.0.zip/download). These JARs are needed: `lwjgl.jar` , `lwjgl_util.jar` , `jinput.jar` + all natives for respective platform.
