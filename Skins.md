@@ -7,4 +7,6 @@ Skin is just a single `.png` file saved on mojang's server. If you're looking fo
 ### Where skins are saved
 This is the key part of this page. Retrieving a player skin is nothing else than downloading a single file. To build the URL, you only need player's name: `https://s3.amazonaws.com/MinecraftSkins/<PLAYER_NAME>.png`. Just substitute `<PLAYER_NAME>` and you're good to go. Here, download my skin :) [https://s3.amazonaws.com/MinecraftSkins/Tomsik68.png](https://s3.amazonaws.com/MinecraftSkins/Tomsik68.png)
 
+There's also another URL for this, which is newer: `https://skins.minecraft.net/MinecraftSkins/<PLAYER_NAME>.png`
+
 Please note, that player names are **CaSe-SeNsItIvE**!
