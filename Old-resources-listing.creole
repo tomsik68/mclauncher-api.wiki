@@ -1,6 +1,6 @@
 === Introduction ===
 Minecraft as a game is not just a single JAR file. It also consist of sounds, music & translation files.
-This page describes how to download resources for Minecraft versions from assets.minecraft.net. The <res_dir> variable I'm using in paths refers to .minecraft/resources and AFAIK, you always need to refer to 
+This page describes how to download resources for Minecraft versions from assets.minecraft.net. The <res_dir> variable I'm using in paths refers to `.minecraft/resources`.
 
 === Analyzing ===
 Resource list is in XML format, so I'll elaborate here:
