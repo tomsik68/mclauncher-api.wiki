@@ -1,6 +1,6 @@
 This page describes how to include MCLauncherAPI in your projects. MCLauncherAPI targets Java6, but it should work also on higher versions.
 
-**Please note this page still isn't finished, so some things from this tutorial might not work. If you find out something doesn't work, please open a ticket and write a good description of what you were trying to do. I'll be glad to help :) **
+**Please note this page still isn't finished, so some things from this tutorial might not work. If you find out something doesn't work, please open a ticket and write a good description of what you were trying to do. I'll be glad to help :)**
 
 ### Stable version
 
