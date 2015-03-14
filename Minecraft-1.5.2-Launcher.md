@@ -23,7 +23,7 @@ System.setProperty("org.lwjgl.librarypath", new File(gameDir,"bin"+File.separato
 ### Create AppletStub subclass
 Basically, you need to come up with something like [LauncherComponent](https://github.com/tomsik68/mclauncher-api/blob/master/src/main/java/sk/tomsik68/mclauncher/impl/versions/mcassets/LauncherComponent.java). Because my LauncherComponent is so messy, I'm going to note some important parts of it on this wiki page. First of all, it's really important that you register your launcher as a system property, or it may not work with forge etc. This is accomplished by: 
 
-`System.setProperty("minecraft.applet.WrapperClass", "YOUR_LAUNCHER_CLASS_NAME_HERE");` (LauncherComponent.java,line #30)
+`System.setProperty("minecraft.applet.WrapperClass", "YOUR_LAUNCHER_CLASS_NAME_HERE");` (LauncherComponent.java,line #27)
 
 Once you call start method of Applet, the AppletStub should create a minecraft Applet and start it. Continous calls to repaint() method are recommended, or else the applet won't draw nicely :).
 
