@@ -39,6 +39,7 @@ You may have noticed some features had gone away, but that's because this projec
 - Download MC 1.5 and 1.6+ along with resources and libraries
 - Launch MC 1.5
 - Launch MC 1.6
+- Use mods that work by being injected to the classpath on 1.6+
 
 ### Libraries
 I can't create the entire launcher on my own, so I'll be using some libraries, which I'll list here:
