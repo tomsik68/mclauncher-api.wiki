@@ -8,7 +8,7 @@ This page will be about launching minecraft 1.5.2 or older versions. These versi
 5. Run the AppletStub
 
 ### Load all libraries
-MineCraft doesn't run on pure java, so you need to load a few libraries before starting it. Loading libraries is done by using [CustomClassLoader](https://github.com/tomsik68/mclauncher-api/blob/master/src/sk/tomsik68/mclauncher/impl/versions/mcassets/CustomClassLoader.java). This ClassLoader basically allows you to add your own `java.io.File`s to classpath. So you can use it to add LWJGL JARs.
+MineCraft doesn't run on pure java, so you need to load a few libraries before starting it. Loading libraries is done by using [CustomClassLoader](https://github.com/tomsik68/mclauncher-api/blob/master/src/main/java/sk/tomsik68/mclauncher/impl/versions/mcassets/CustomClassLoader.java). This ClassLoader basically allows you to add your own `java.io.File`s to classpath. So you can use it to add LWJGL JARs.
 
 These JARs are required:
 * jinput.jar
@@ -21,7 +21,7 @@ After you load all these JARs, you have to specify where native files are. Nativ
 System.setProperty("org.lwjgl.librarypath", new File(gameDir,"bin"+File.separator+"natives").getAbsolutePath());`
 `System.setProperty("net.java.games.input.librarypath", new File(gameDir,"bin"+File.separator+"natives").getAbsolutePath());`
 ### Create AppletStub subclass
-Basically, you need to come up with something like [LauncherComponent](https://github.com/tomsik68/mclauncher-api/blob/master/src/sk/tomsik68/mclauncher/impl/versions/mcassets/LauncherComponent.java). Because my LauncherComponent is so messy, I'm going to note some important parts of it on this wiki page. First of all, it's really important that you register your launcher as a system property, or it may not work with forge etc. This is accomplished by: 
+Basically, you need to come up with something like [LauncherComponent](https://github.com/tomsik68/mclauncher-api/blob/master/src/main/java/sk/tomsik68/mclauncher/impl/versions/mcassets/LauncherComponent.java). Because my LauncherComponent is so messy, I'm going to note some important parts of it on this wiki page. First of all, it's really important that you register your launcher as a system property, or it may not work with forge etc. This is accomplished by: 
 
 `System.setProperty("minecraft.applet.WrapperClass", "YOUR_LAUNCHER_CLASS_NAME_HERE");` (LauncherComponent.java,line #30)
 
