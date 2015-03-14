@@ -1,5 +1,5 @@
 ### What's this page about?
-This page will be about launching minecraft 1.5.2 or older versions. These versions require you to create the JFrame with an AppletStub inside it and then run minecraft basically. This page describes what's happening inside the [Relauncher](https://github.com/tomsik68/mclauncher-api/blob/master/src/sk/tomsik68/mclauncher/impl/versions/mcassets/Relauncher.java) class, so you can open it  if you want. **Yes, you need to know java to understand this.**
+This page will be about launching minecraft 1.5.2 or older versions. These versions require you to create the JFrame with an AppletStub inside it and then run minecraft basically. This page describes what's happening inside the [Relauncher](https://github.com/tomsik68/mclauncher-api/blob/master/src/main/java/sk/tomsik68/mclauncher/impl/versions/mcassets/Relauncher.java) class, so you can open it  if you want. **Yes, you need to know java to understand this.**
 ### The process
 1. Load all libraries neccessary
 2. Create an AppletStub subclass
