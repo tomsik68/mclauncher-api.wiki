@@ -26,6 +26,7 @@ Here's a little list of what's done(x = done,> = working on it, everything_else 
 - [x] Download & install libraries
 - [x] Launching MC
 - [x] RAM changer
+- [x] Modding interface
 - [>] Ping servers
 - [ ] User-requested features will appear here...
 
