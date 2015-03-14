@@ -53,6 +53,9 @@ This wiki is split up into 2 parts: Documentation and API Guides.
 The documentation part is for those who want to know how the API works or rewrite it to a different language. I basically reverse-engineered the minecraft launcher and wrote that.
 
 API Guides part is for people who are not interested in how the API works, but they want to learn to work with the API. 
+
+A little note: on the right side, you can see a list of pages on the wiki. This list can be used to navigate, but wiki was written in a way so that you shouldn't need it. It's there just in case you're looking for something specific...
+
 ### API Guides
 **This is for people who want to create their own launcher**
 
