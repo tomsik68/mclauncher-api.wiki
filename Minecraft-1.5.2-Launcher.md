@@ -27,7 +27,7 @@ Basically, you need to come up with something like [LauncherComponent](https://g
 
 Once you call start method of Applet, the AppletStub should create a minecraft Applet and start it. Continous calls to repaint() method are recommended, or else the applet won't draw nicely :).
 
-Another important part of your AppletStub is the replace() method. It has to do exactly what that one in my LauncherComponent does. Don't ask me why, it just works like that.(LauncherComponent.java,line #100)
+Another important part of your AppletStub is the replace() method. It has to do exactly what that one in my LauncherComponent does. Don't ask me why, it's just regular java applet initialization code.(LauncherComponent.java,line #97)
 
 ### Applet parameters
 Your custom AppletStub should also contain a Map of Applet parameters(LauncherComponent.java,line #23)
