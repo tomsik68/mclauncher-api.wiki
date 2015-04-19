@@ -9,7 +9,7 @@ Every client gets an UUID generated on the first launcher run. This UUID is used
 === Prerequisities ===
 * Client token is generated
 * User has Mojang account
-* Basic knowledge of [[|http://wiki.vg/Authentication]]
+* Basic knowledge of Minecraft Authentication System (http://wiki.vg/Authentication)
 === Session ID-based ===
 ==== Prepare the request ====
 The request is a JSON data structure, so I'll just paste an example one:
