@@ -23,3 +23,4 @@ Guides are sorted in order of difficulty and how you should do these things...
 3. [[Install Minecraft|API-Guide:-Install-MineCraft]] - Installing Minecraft
 4. [[LAN Server Discovery|API-Guide:-Server-Discovery-on-LAN]] - Discovering servers which are running on Local Area Network
 5. [[API Guide: Running the game|API-Guide:-Running-the-game]] - Start MineCraft!
+6. [[API Guide: Loading saved servers|API-Guide:-Loading-saved-servers]] - Loading users' favourite servers from servers.dat
