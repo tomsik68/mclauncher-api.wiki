@@ -76,4 +76,4 @@ This table is not final and can change at any time(scroll right to see example v
 
 ### What to do next
 Just run the command. Be it in java using `ProcessBuilder`, in python using `subprocess` or in Visual Basic using `Shell`, it'll always work.
-This is really where Launcher's work ends. Minecraft should be running after this step. Tip: If you want a little neat console window, all you need to do is to read from the process. However, you need to lookup your language tutorial to do this, as I only know how to do that in java :)
+This is really where Launcher's work ends. Minecraft should be running after this step. Tip: If you want a little neat console window, all you need to do is to read from the process's stdout stream. However, you need to lookup your language tutorial to do this, as I only know how to do that in java(`Process.getInputStream()` may be used, along with a `BufferedReader` to read input line by line like I do that in TestMCDownloadLaunch for example) :)
