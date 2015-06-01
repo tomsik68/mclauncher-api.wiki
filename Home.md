@@ -80,7 +80,8 @@ Sections currently documented(the sections are sorted depending on which is happ
 * [[How to run Minecraft >=1.6|Minecraft-1.6-Launcher]]
 
 ### Utilities
-* JSON viewer - http://jsonviewer.stack.hu/
+* JSON viewer(formats JSON string) - http://jsonviewer.stack.hu/
+* Bytecode-viewer(decompiles a JAR using 3 decompilers) - https://github.com/Konloch/bytecode-viewer
 
 ### Are you smarter?
 If you know more, you can feel free to fork the repo and add your own knowledges to wiki or improve on the code. After that, you can even pull-request the changes and I'll most likely accept them :)
