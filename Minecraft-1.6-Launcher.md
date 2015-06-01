@@ -50,6 +50,8 @@ Djava.library.path=[PATH_TO_NATIVES]
 --server [SERVER_IP]
 --port [SERVER_PORT]
 ```
+Note: On windows systems, `[PATH_TO_LIBRARY]` strings are separated by `;` rather than `:`, which is used on *nixes
+
 ### Now the options
 This table is not final and can change at any time(scroll right to see example values):
 
