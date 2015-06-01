@@ -48,7 +48,7 @@ If you're just coding your launcher, you don't need to worry about this very muc
 I can't create the entire launcher on my own, so I'll be using some libraries, which I'll list here:
 - JSON-smart 1.1.1 - A small & fast JSON parsing library - http://code.google.com/p/json-smart/
 - JOptSimple 4.5 - Command line argument parsing library - http://pholser.github.io/jopt-simple/
-- flow-nbt for NBT stuff - https://github.com/flow/nbt
+- flow-nbt 1.0.0 - reading/writing NBT files - https://github.com/flow/nbt
 
 ### WIKI organization
 This wiki is split up into 2 parts: Documentation and API Guides.
