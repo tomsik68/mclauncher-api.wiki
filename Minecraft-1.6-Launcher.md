@@ -6,7 +6,7 @@ This section briefly describes what to do:
 1. Check what libraries you need(you should have them downloaded by now).
 2. You need version you want to play.
 3. You must be logged in and have session token + UUID.
-4. Before every launch, you must not forget to extract natives somewhere. The directory where you extracted them is called [NATIVES_DIR]
+4. Before every launch, you must not forget to extract natives somewhere. The directory where you extracted them is called [PATH_TO_NATIVES]
 5. Build the command as described on this page and run it. This will launch the game.
 
 ### Let's build the command line...
