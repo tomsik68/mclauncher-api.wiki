@@ -32,14 +32,17 @@ Here's a little list of what's done(x = done,> = working on it, everything_else 
 
 You may have noticed some features had gone away, but that's because this project was few months ago an attempt to create a launcher. Then, I realized I need more than one launcher, so I changed it to an API and began documenting. It's really fun though :)
 
+#### A word about minecraft versions...
+
+If you're just coding your launcher, you don't need to worry about this very much, as everything is taken care of for you. However, if you're trying to fork/re-create the API based on wiki, read on. You're probably aware of the fact, that Minecraft launcher was drastically changed with Minecraft release 1.6. This included new login system, new resource download system, more libraries to be downloaded, new way of launching minecraft and more. That's why each section of this wiki listed in "Documentation" talks about either Minecraft versions 1.5.2 or below (<=1.5.2) or Minecraft versions 1.6 or above (>=1.6). Sometimes noted as 1.6+, I'm sorry for inconsistency, I'll clean it up sometime :)
+
 #### What can it do right now?
 
 - Login legacy + yggdrassil
 - Check version lists
-- Download MC 1.5 and 1.6+ along with resources and libraries
-- Launch MC 1.5
-- Launch MC 1.6
-- Use mods that work by being injected to the classpath on 1.6+
+- Download Minecraft along with resources and libraries
+- Launch Minecraft
+- Use mods that work by being injected to the classpath on versions >=1.6
 
 ### Libraries
 I can't create the entire launcher on my own, so I'll be using some libraries, which I'll list here:
@@ -71,10 +74,10 @@ Sections currently documented(the sections are sorted depending on which is happ
 * [[New login information saving|New-login-information-saving]]
 * [[Working directory location|Working-directory]]
 * [[Where to download minecraft.jar|Where-to-download-minecraft.jar]]
-* [[Minecraft 1.5.2 resources|Old-resources-listing]]
-* [[Minecraft 1.6+ resources|Minecraft-1.6-resources]]
-* [[How to run Minecraft 1.5.2 (applet requirements,properties)|Minecraft-1.5.2-Launcher]]
-* [[How to run Minecraft 1.6|Minecraft-1.6-Launcher]]
+* [[Minecraft <=1.5.2 resources|Old-resources-listing]]
+* [[Minecraft >=1.6 resources|Minecraft-1.6-resources]]
+* [[How to run Minecraft <=1.5.2 (applet requirements,properties)|Minecraft-1.5.2-Launcher]]
+* [[How to run Minecraft >=1.6|Minecraft-1.6-Launcher]]
 
 ### Utilities
 * JSON viewer - http://jsonviewer.stack.hu/
