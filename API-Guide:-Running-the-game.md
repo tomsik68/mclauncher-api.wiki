@@ -35,5 +35,5 @@ This will create the ultimate long command to run Minecraft. After you created t
 
 Now variable `game` stores the process which is running Minecraft! You can kill it, wait for it to close etc or do whatever you want with it.
 
-If you're unsure about what I wrote about on this page, I recommend you check out the actual code right here: https://github.com/tomsik68/mclauncher-api/blob/master/test/TestMCDownloadLaunch.java
+If you're unsure about what I wrote about on this page, I recommend you check out the actual code right here: https://github.com/tomsik68/mclauncher-api/blob/master/src/test/java/TestMCDownloadLaunch.java
 It really helps to learn by example...
