@@ -12,8 +12,35 @@ Development versions are usually unstable and lots of these versions can be crea
 
 #### I use Maven
 
-MCLauncherAPI uses maven2 to automate compilation process, so if you know how to use maven, download the project, compile it, publish it to your local repo and add it as a dependency to your project.
+MCLauncherAPI uses maven2 to automate compilation process, so if you know how to use maven, you can add my maven repository:
+```
+<project>
+  <repositories>
+    <repository>
+      <id>sk_tomsik68</id>
+      <name>Tomsik68's maven repository</name>
+      <url>https://raw.githubusercontent.com/tomsik68/maven-repo/master/</url>
+    </repository>
+  </repositories>
+</project>
+```
+and then add mclauncher-api as dependency to your project:
+
+```
+<project>
+    <dependencies>
+        <dependency>
+			<groupId>sk.tomsik68</groupId>
+			<artifactId>mclauncher-api</artifactId>
+			<version>0.3.1</version>
+        </dependency>
+    </dependencies>
+</project>
+```
+
+download the project, compile it, publish it to your local repo and add it as a dependency to your project.
 
 #### I don't want to use Maven
 
-You can grab version from the latest commit using `git clone https://github.com/tomsik68/mclauncher-api.git`. Then, add the source to your favourite IDE, then add [json-smart version 1.1.1](http://code.google.com/p/json-smart/) as a library to the project and it should compile!
+You can download pre-built JARs from releases section or here: https://github.com/tomsik68/maven-repo/tree/master/sk/tomsik68/mclauncher-api
+Select the version you want to use(latest is the best) and download mclauncher-api-{version}.jar . You can also download javadocs and sources jars if you want.
