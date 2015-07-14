@@ -27,3 +27,5 @@ Here's a quick table of methods that are offered to you:
 |getVersionList|Returns list of all available minecraft versions|
 |updateMinecraft|Updates specified version of minecraft|
 |launchMinecraft|Runs minecraft and returns process|
+
+For more information, check javadocs here: http://tomsik68.github.io/mclauncher-api/javadoc/0.3.1/sk/tomsik68/mclauncher/backend/MinecraftLauncherBackend.html
