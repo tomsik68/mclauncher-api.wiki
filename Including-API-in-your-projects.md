@@ -6,6 +6,12 @@ This page describes how to include MCLauncherAPI in your projects. MCLauncherAPI
 
 If you want to use this in your project, it's recommended to download the latest JAR file available in releases section on top of the page. Except of the API itself, you need [json-smart version 1.1.1](http://code.google.com/p/json-smart/). Add both of these JAR files to build path using your IDE and you're ready to code!
 
+#### Javadocs for everyone!
+Online Javadocs for the API are available at these sites(choose your version): 
++ 0.3.1: https://tomsik68.github.io/mclauncher-api/javadoc/0.3.1
++ 0.3: https://tomsik68.github.io/mclauncher-api/javadoc/0.3
++ 0.2.1: https://tomsik68.github.io/mclauncher-api/javadoc/0.2.1
+
 ### Development versions
 
 Development versions are usually unstable and lots of these versions can be created in very short time. So only do this if you want to keep up with the latest features even though they're very unstable... 
