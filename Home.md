@@ -80,6 +80,12 @@ Sections currently documented(the sections are sorted depending on which is happ
 * [[How to run Minecraft <=1.5.2 (applet requirements,properties)|Minecraft-1.5.2-Launcher]]
 * [[How to run Minecraft >=1.6|Minecraft-1.6-Launcher]]
 
+### Javadocs
+Javadocs are handy. If you want to use them, they're available from maven repository, but also online here(select your version) :
++ 0.3.1: https://tomsik68.github.io/mclauncher-api/javadoc/0.3.1
++ 0.3: https://tomsik68.github.io/mclauncher-api/javadoc/0.3
++ 0.2.1: https://tomsik68.github.io/mclauncher-api/javadoc/0.2.1
+
 ### Utilities
 * JSON viewer(formats JSON string) - http://jsonviewer.stack.hu/
 * Bytecode-viewer(decompiles a JAR using 3 decompilers) - https://github.com/Konloch/bytecode-viewer
