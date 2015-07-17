@@ -1,6 +1,6 @@
 # Working with the API
 
-+ [[Including-API-in-your-projects|Add the API to your project]]
++ [[Add the API to your project|Including-API-in-your-projects]]
 
 ***
 
