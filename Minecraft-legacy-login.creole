@@ -67,4 +67,4 @@ If your received data don't contain {{{:}}} then you can tell it's some kind of 
 # "Bad Request" - You didn't include all parameters or some of parameters has invalid value.
 # "Bad Login" - Wrong username/password
 === What now? ===
-After you logged in successfully, I recommend you wait until more stuff is documented ;)
+After you logged in successfully, you can save your login information. It's recommended to use [[https://github.com/tomsik68/mclauncher-api/wiki/New-Login-Information-Saving|the new way of saving login details]].
