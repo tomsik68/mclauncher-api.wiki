@@ -1,65 +1,51 @@
 ### Introduction
-The new launcher allows users to save more profiles. As you may have suspected, it uses JSON to save your profiles. This file is in .minecraft/launcher_profiles.json.
+The new launcher allows users to save more profiles. As you may have suspected, it uses JSON to save your profiles. This file is in .minecraft/launcher_profiles.json. The file is very confusing, since it's saving more things in one. It combines preferences of minecraft launching process and login information, which should be separated in my opinion...
 ### What's in the file
-This is first part of the file:
-
-    {
-        "profiles": {
-            "(Default)": {
-                "name": "(Default)",
-                "gameDir": "/home/user/.minecraft",
-                "lastVersionId":"1.6.4",
-                "javaDir": "/usr/bin/java",
-                "javaArgs": "-Xmx3G -Xms1G",
-                "resolution": {
-                    "width": 1920,
-                    "height": 1080
-                },
-                "allowedReleaseTypes": ["snapshot","old-beta","old-alpha","release"],
-                "playerUUID":"blahblahblah",
-                "useHopperCrashService": false,
-                "launcherVisibilityOnGameClose":"hide launcher and re-open when game closes"
-            }
-        },
-        "selectedProfile": "(Default)",
-        "clientToken": "blahblahblah"
-        "authenticationDatabase": {} // continues below
+This is the entire file:
+```
+{
+  "profiles": {
+    "Tomsik68": {
+      "name": "Tomsik68",
+      "javaDir": "/usr/lib/jvm/java-8-openjdk/jre/bin/java",
+      "javaArgs": "-Xmx1G -XX:+UseConcMarkSweepGC -XX:+CMSIncrementalMode -XX:-UseAdaptiveSizePolicy -Xmn128M",
+      "launcherVisibilityOnGameClose": "hide launcher and re-open when game closes"
+    },
+    "Forge": {
+      "name": "Forge",
+      "lastVersionId": "1.8-Forge11.14.3.1450"
     }
-
+  },
+  "selectedProfile": "Tomsik68",
+  "clientToken": "client-token",
+  "authenticationDatabase": {
+    "UUID": {
+      "displayName": "Tomsik68",
+      "userProperties": [
+        {
+          "name": "twitch_access_token",
+          "value": "my_twitch_token"
+        }
+      ],
+      "accessToken": "my_session_id",
+      "userid": "my_user_id",
+      "uuid": "UUID",
+      "username": "tomsik68@gmail.com"
+    }
+  },
+  "selectedUser": "UUID",
+  "launcherVersion": {
+    "name": "1.6.13",
+    "format": 17
+  }
+}
+```
 
 ---
-#### Nodes in the file
-|Node name|Value Type|Description|
-|:-------|:---------:|:---------|
-|profiles|MAP|Information about profiles|
-|selectedProfile|STRING|Name of recently selected profile|
-|clientToken|STRING|UUID generated on first run of the launcher, unique for each machine|
-|authenticationDatabase|MAP|Stores authentication information(continues below)|
-
-#### Profile properties
-This table describes structure of one profile in `profiles` node.
-
-|Node name|Value Type|Description|
-|:-------|:---------:|:---------|
-|name|STRING|Name of this profile|
-|gameDir|STRING|Selected minecraft directory|
-|lastVersionId|STRING|Last version played using this profile|
-|javaDir|STRING|Java directory(e.g. C:\Program Files\java\jre\bin)|
-|javaArgs|STRING|Additional arguments for the java process|
-|resolution|MAP|Resolution of minecraft game window (contains nodes `width` and `height`)|
-|allowedReleaseTypes|ARRAY|Versions that can show in the version list(all acceptable values are in the example above)|
-|playerUUID|STRING|UUID of player associated with this profile|
-|useHopperCrashService|BOOLEAN|Whether to report errors to Mojang|
-|launcherVisibilityOnGameClose|STRING|How should launcher behave when you close the game(check below)|
-
-##### Launcher visibility rules
-
-These are all values you can find in `launcherVisibilityOnGameClose` node described above:
-* "hide launcher and re-open when game closes"
-* "close launcher when game starts"
-* "keep the launcher open"
 
 #### Authentication database
+Let's get straight to authentication database, because that's the only section which stores login information. 
+
 Let's start by JSON example:
 
     "player-uuid": {
@@ -70,9 +56,9 @@ Let's start by JSON example:
         "displayName": "Tomsik68"
     }
 
-These values are false, they're just made up to complete the example :)
+I had to hide the real values, because exposing them is dangerous :)
 
-Let's make a table again!(yeah, markdown...). Value type for all these nodes is string, so I'm not putting it down...
+Let's make a table!(yeah, markdown...). Value type for all these nodes is string, so I'm not putting it down...
 
 |Node name|Description|
 |:-------|:---------|
