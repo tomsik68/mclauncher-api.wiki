@@ -14,6 +14,9 @@ Before writing a software, you should think about what it should do. Here are so
 
 MCLauncher-API will try to help you with most of these tasks.
 
+**Wise words from wiki author: 
+> This wiki is terribly structured. Use the sidebar to help yourself :) **
+
 ### Work Ordering
 So as we have these features written, we should now tell the order. I chose the easiest order: Do it as we do it while launching minecraft: First, I'll work on login, then remember profile, version list, version install, install libraries, run minecraft, install textures & resources,...
 
