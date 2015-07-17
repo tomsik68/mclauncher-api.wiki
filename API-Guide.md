@@ -22,4 +22,4 @@ Guides are sorted in order of difficulty and how you should do these things...
 + [[Login|API-Guide:-Login]] - Logging in (both new and old way)
 + [[Profile I/O|API-Guide:-Profile-Saving,Loading]] - Saving/Loading passwords in minecraft way
 + [[LAN Server Discovery|API-Guide:-Server-Discovery-on-LAN]] - Discovering servers which are running on Local Area Network
-+ [[API Guide: Loading saved servers|API-Guide:-Loading-saved-servers]] - Loading users' favourite servers from servers.dat
++ [[Loading saved servers|API-Guide:-Loading-saved-servers]] - Loading users' favourite servers from servers.dat
