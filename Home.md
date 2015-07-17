@@ -75,7 +75,7 @@ Sections currently documented(the sections are sorted depending on which is happ
 * [[New login information saving|New-login-information-saving]]
 * [[Working directory location|Working-directory]]
 * [[Where to download minecraft.jar|Where-to-download-minecraft.jar]]
-* [[Minecraft <=1.5.2 resources|Old-resources-listing]]
+* [[Minecraft <= 1.5.2 resources|Old-resources-listing]]
 * [[Minecraft >=1.6 resources|Minecraft-1.6-resources]]
 * [[How to run Minecraft <=1.5.2 (applet requirements,properties)|Minecraft-1.5.2-Launcher]]
 * [[How to run Minecraft >=1.6|Minecraft-1.6-Launcher]]
