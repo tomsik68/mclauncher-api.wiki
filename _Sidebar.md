@@ -12,16 +12,16 @@
 
 ***
 
-+ [[Login|API-Guide:-Login]] - Logging in (both new and old way)
++ [[Login|API-Guide:-Login]] - Logging in with password or session ID
 
 ***
 
-+ [[Profile I/O|API-Guide:-Profile-Saving,Loading]] - Saving/Loading passwords in minecraft way
++ [[Profile I/O|API-Guide:-Profile-Saving,Loading]] - Saving/Loading login credentials
 
 ***
 
-+ [[LAN Server Discovery|API-Guide:-Server-Discovery-on-LAN]] - Discovering servers which are running on Local Area Network
++ [[LAN Server Discovery|API-Guide:-Server-Discovery-on-LAN]] - Discovering servers which are running on LAN
 
 ***
 
-+ [[Loading saved servers|API-Guide:-Loading-saved-servers]] - Loading users' favourite servers from servers.dat
++ [[Loading saved servers|API-Guide:-Loading-saved-servers]] - Loading servers from servers.dat
