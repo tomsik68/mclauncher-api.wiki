@@ -249,4 +249,7 @@ This is the class in minecraft.jar that contains main method.
 
 These rules probably tell the launcher which OSs have problems with the minecraft version. //TODO needs better description...
 
+
+### Forge
+
 If you also want to be compatible with Forge versions, you will need to look at this page: [[Version Inheritance & Forge]]
