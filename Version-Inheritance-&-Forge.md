@@ -1,3 +1,7 @@
+**This page is still WIP, as I didn't figure it out completely. I need to spend more time on this...**
+
+***
+
 ### Introduction
 Many people come here only to make launcher for their favourite modpack and modpacks without Forge are not modpacks, right? :)
 
