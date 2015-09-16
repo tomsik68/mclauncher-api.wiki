@@ -39,7 +39,7 @@ Here's a table of all parameters and their values accepted by minecraft applet:
 | :------------- | :--------------|:--------------: |:----: |
 | username | Player name, player should be logged in(can be changed as you wish)|all strings < 32 chars|x|
 | sessionid | Session ID - sort of password, but not password | random strings | x |
-| downloadticket | This isn't used anymore, always has value 'deprecated' | deprecated | x |
+| downloadticket | This isn't used anymore, always has value 'deprecated' | `deprecated` | x |
 | latestversion | Old way to tell launcher, that there's an update available(actually downloaded from the internet while logging in legacy way) | unix timestamps | x |
 | stand-alone | Whether to display the 'Quit' button in main menu | `true` or `false` |  |
 | demo | If this is a demo. | `true` or `false` | |
