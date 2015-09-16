@@ -165,9 +165,12 @@ This is the version list. It includes basic information about available versions
     }
 }}}
 * id = Version ID (1.6.1 or 13w18c) **ATTENTION: THIS IS NOT UNIQUE, AS YOU MAY FIND SNAPSHOT CALLED 1.5.2 AND RELEASE 1.5.2 IN THE LIST!**
-* time = when it is released
-* releaseTime = when it was uploaded
+* time
+* releaseTime
 * type = release/snapshot
+
+I didn't figure out the difference between `time` and `releaseTime` fields, so don't ask me about that(sometimes, they're the same, sometimes they differ in hours, minutes, seconds or days...).
+
 ===== Latest section =====
 {{{
 "latest": {
