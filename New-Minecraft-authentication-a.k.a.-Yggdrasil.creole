@@ -1,2 +1,3 @@
 No, I don't have a clue why this is called Yggdrasil ;).
-wiki.vg has a better article here: [[http://wiki.vg/Authentication|http://wiki.vg/Authentication]]
+
+wiki.vg has a great article here: [[http://wiki.vg/Authentication|http://wiki.vg/Authentication]]
