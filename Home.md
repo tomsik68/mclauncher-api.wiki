@@ -34,7 +34,7 @@ Here's a little list of what's done([x] = done,[>] = working on it, everything e
 - [>] Forge compatibility
 - [ ] User-requested features will appear here...
 
-You may have noticed some features had gone away, but that's because this project was few months ago an attempt to create a launcher. Then, I realized I need more than one launcher, so I changed it to an API and began documenting. It's really fun though :)
+You may have noticed some features had gone away, but that's because this project was at its beginning an attempt to create a launcher. Then, I realized I need more than one launcher, so I changed it to an API and began documenting various aspects of minecraft launcher. It's really fun though :)
 
 #### What can it do right now?
 
