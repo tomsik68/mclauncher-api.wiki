@@ -31,7 +31,8 @@ Here's a little list of what's done([x] = done,[>] = working on it, everything e
 - [x] RAM changer
 - [x] Modding interface
 - [>] Ping servers
-- [>] Forge compatibility
+- [x] Forge compatibility
+- [ ] Play offline
 - [ ] User-requested features will appear here...
 
 You may have noticed some features had gone away, but that's because this project was at its beginning an attempt to create a launcher. Then, I realized I need more than one launcher, so I changed it to an API and began documenting various aspects of minecraft launcher. It's really fun though :)
@@ -95,12 +96,12 @@ Sections currently documented(the sections are sorted depending on which is happ
 * Bytecode-viewer(decompiles a JAR using 3 decompilers) - https://github.com/Konloch/bytecode-viewer
 
 ### Are you smarter?
-If you know more, you can feel free to fork the repo and add your own knowledges to wiki or improve on the code. After that, you can even pull-request the changes and I'll most likely accept them :)
+If you know more, you can feel free to fork the repo, add your own knowledges to wiki or improve on the code. After that, you can even pull-request the changes and I'll most likely accept them :)
 
 ### Are you less smart?
-Feel free to open an issue to ask RELATED questions.
+Feel free to open an issue to ask RELATED questions. Before asking a question, please spend some time searching the whole issue list - https://github.com/tomsik68/mclauncher-api/issues?utf8=%E2%9C%93&q=is%3Aissue+is%3Aclosed+is%3Aopen
 
 ## Launcher List 
 API has been around for short time, but it's already possible to write a working launcher using it! If you're looking for launchers created with this, look at our [[Launcher List Page|Launcher-List]]
 
-If you want your launcher to be listed, toss me an e-mail to tomsik68@gmail.com
+If you want your launcher to be listed, toss me an e-mail to tomsik68@gmail.com or edit the wiki page yourself :)
