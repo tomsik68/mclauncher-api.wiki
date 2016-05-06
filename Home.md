@@ -85,6 +85,7 @@ Sections currently documented(the sections are sorted depending on which is happ
 * [[Old login information saving|Old-login-info-saving]]
 * [[New login information saving|New-login-information-saving]]
 * [[Working directory location|Working-directory]]
+* [[What you need to know before installing minecraft|Before-installing]]
 * [[Where to download minecraft.jar|Where-to-download-minecraft.jar]]
 * [[Minecraft &lt;= 1.5.2 resources|Old-resources-listing]]
 * [[Minecraft >=1.6 resources|Minecraft-1.6-resources]]
