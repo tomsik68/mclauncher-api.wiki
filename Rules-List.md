@@ -22,15 +22,17 @@ It's essentially list of rules that describe compatibility of given component(mi
 
 ### Satisfying rule list
 
-*In other pages, I'm using the term rule list is "satisfied". I'm now going to clarify what that means*
+**In other pages, I'm using the term rule list is "satisfied". I'm now going to clarify what that means**
 
 ---
 
 Before I talk about the list as whole thing, let's talk about rules at first. Rule is either system-specific or general. General rules don't have operating system nor version specified. System-specific rules have either operating system name or both os name and version specified. General rules apply to every operating system.
 
-System-specific rules have an "os" section. This section contains 2 keys.
+System-specific rules have an "os" section. This section contains 1 or 2 keys.
 The first one is name of operating system - it's an enumerated type and valid values are: `windows`, `linux`, `osx`.
 The second one is a version. The version is actually a java regular expression, which is then matched against `System.getProperty("os.version")`.
+
+The section works like this: If there's a version, there must be name. If there's only name, the rule applies to all versions of that os. If there's both name and version, both name and version need to match for the rule to apply.
 
 There are a two simple rules to evaluate(or find out whether the list is satisfied) the list.
 
