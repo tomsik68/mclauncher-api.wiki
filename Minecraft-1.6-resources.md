@@ -5,7 +5,19 @@ Minecraft 1.6 introduced a new resource system. This resource system migrates so
 The new resource system is made of indexes and objects. Index tells you which objects exist and object is a file. 
 
 ### Where are indexes
-Index can only be downloaded after you download a MC version description file(the JSON thingy). The JSON thingy includes `assets` key, which tells you which index you need to check. If there's no `assets`, launcher defaults to `legacy`. Once you're ready to download index, you can download it from `https://s3.amazonaws.com/Minecraft.Download/indexes/<INDEX_NAME>.json`. where INDEX_NAME is name of index. You should have this from your JSON file. Indexes are downloaded to `.minecraft/assets/indexes/<INDEX_NAME>.json` . Once you download it, you need to parse it of course.
+Index can only be downloaded after you download a MC version description file(the JSON thingy). The JSON thingy includes `assetsIndex` key, which gives sufficient information about asset index. Just to remind you, I'm talking about this little section:
+
+```
+    "assetIndex": {
+        "id": "1.9",
+        "sha1": "8549e8aca91ee8b8d1620e9e8252d477f16a56d5",
+        "size": 137552,
+        "url": "https://launchermeta.mojang.com/mc-staging/assets/1.9/8549e8aca91ee8b8d1620e9e8252d477f16a56d5/1.9.json",
+        "totalSize": 120896362
+    }
+```
+
+The key parameter here is the URL to the assetIndex. SHA1 is hash of the `1.9.json` file, size is its size and total size is (probably) size of the entire index(it would make sense, right?).
 
 #### Parsing index
 Parsing index is quite easy. All it contains is bunch of objects(I'm not pasting all of them, since that would take too much space.):
