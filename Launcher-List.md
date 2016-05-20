@@ -3,6 +3,14 @@
 **If you create a launcher, you can write me an e-mail to tomsik68@gmail.com and I can add it here :)
 Your launcher doesn't have to be perfect to be added, the goal of this page is to provide people with as many launchers as possible :)**
 
+### BuddyVerse Launcher
+
+Official launcher for BuddyVerse server network. The launcher is great example of what mclauncher-api is capable of. It helps make minecraft kid-safe by making sure kids can only join BuddyVerse server. 
+
+BuddyVerse is also big supporter of mclauncher-api.
+
+Link: https://buddyverse.com/forum/resources/categories/launcher.2/
+
 ### Podshot's Launcher
 
 **Warning: This launcher is still under development, so it may contain bugs**
