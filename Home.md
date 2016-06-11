@@ -102,6 +102,12 @@ If you know more, you can feel free to fork the repo, add your own knowledges to
 ### Are you less smart?
 Feel free to open an issue to ask RELATED questions. Before asking a question, please spend some time searching the whole issue list - https://github.com/tomsik68/mclauncher-api/issues?utf8=%E2%9C%93&q=is%3Aissue+is%3Aclosed+is%3Aopen
 
+### Let's chat!
+There's an official gitter channel for mclauncher-api. You can stop by whether you need some help with your launcher, want to help others, want to chat about the project in general or just like to stay idle in random chat rooms!
+
+
+[![Join the chat at https://gitter.im/tomsik68/mclauncher-api](https://badges.gitter.im/tomsik68/mclauncher-api.svg)](https://gitter.im/tomsik68/mclauncher-api?utm_source=badge&utm_medium=badge&utm_campaign=pr-badge&utm_content=badge)
+
 ## Launcher List 
 API has been around for short time, but it's already possible to write a working launcher using it! If you're looking for launchers created with this, look at our [[Launcher List Page|Launcher-List]]
 
