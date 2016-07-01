@@ -11,6 +11,16 @@ BuddyVerse is also big supporter of mclauncher-api.
 
 Link: https://buddyverse.com/forum/resources/categories/launcher.2/
 
+### MCUnified
+
+**Warning: This launcher is still under development, so it may contain bugs**
+
+Advanced launcher that shows off capabilities of mclauncher-api in great way. It supports multiple minecraft instances along with multiple mojang accounts. This launcher supports forge installation and addings mods from local JAR files.
+
+In the future, it will support installing mods from curseforge.
+
+Link: https://github.com/lizfransen/MCUnified
+
 ### Podshot's Launcher
 
 **Warning: This launcher is still under development, so it may contain bugs**
@@ -23,7 +33,7 @@ Link: https://github.com/Podshot/Minecraft-Launcher
 
 ### OneClickMC
 
-**Warning: This launcher is still under development, so it may contain bugs**
+**Warning: This launcher will always be under development, so it contains bugs**
 
 Very minimalistic launcher that only contains one button "Play". No worries about new versions, sometimes may look as if it was frozen, but that's because of updates.
 
