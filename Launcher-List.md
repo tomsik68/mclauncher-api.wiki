@@ -17,7 +17,7 @@ Link: https://buddyverse.com/forum/resources/categories/launcher.2/
 
 Advanced launcher that shows off capabilities of mclauncher-api in great way. It supports multiple minecraft instances along with multiple mojang accounts. This launcher supports forge installation out of the box, and also installation of mods from curseforge!
 
-Link: https://github.com/lizfransen/MCUnified
+Link: https://lizfransen.github.io/MCUnified/
 
 ### Podshot's Launcher
 
