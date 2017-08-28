@@ -22,7 +22,7 @@ You should try to perform session ID login first, because it's faster and if it 
 
 Also, if you loaded the profile from a file, you will want to overwrite your file with the profile you passed into the login method. That's because your new session ID will be used for next login.
 
-**PLEASE NOTE: If you're testing login and actually type your password in `.java` source file, please make sure to save the source file as `UTF-8`, otherwise you might get a `Bad Request` error from Mojang server.**
+**PLEASE NOTE: If you're testing login and actually type your password in `.java` source file, please make sure to save the source file as `UTF-8`, otherwise you might get a `Bad Request` error from Mojang server. I recommend loading your password from a UTF-8 plain text file in case you really want to test like this...**
 
 ### Logging in legacy style
 Legacy login with the API is extremely simple. All you need to do is this:
