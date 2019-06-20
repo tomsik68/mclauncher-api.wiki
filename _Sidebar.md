@@ -8,7 +8,7 @@
 
 ***
 
-+ [[MinecraftLauncherBackend & GlobalAuthenticationSystem|API-Guide:-MinecraftLauncherBackend-&-GlobalAuthenticationSystem]] - Logging in, Updating, Running the game
++ [[MinecraftLauncherBackend & GlobalAuthenticationSystem|https://github.com/tomsik68/mclauncher-api/wiki/API-Guide%3A-MinecraftLauncherBackend-%26-GlobalAuthenticationSystem]] - Logging in, Updating, Running the game
 
 ***
 
