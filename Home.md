@@ -64,8 +64,6 @@ A little note: on the right side, you can see a list of pages on the wiki. This 
 **This is for people who want to create their own launcher**
 
 API Guides are located [[here|API-Guide]]
-### Documentation 
-I'll be documenting these segments of work as I'll work on them, so others will be able to learn from my resources. 
 
 #### Javadocs!
 Javadocs are handy. If you want to use them, they're available from maven repository, but also online here(select your version) :
@@ -73,10 +71,9 @@ Javadocs are handy. If you want to use them, they're available from maven reposi
 + 0.3: https://tomsik68.github.io/mclauncher-api/javadoc/0.3
 + 0.2.1: https://tomsik68.github.io/mclauncher-api/javadoc/0.2.1
 
-#### A word about minecraft versions...
+### Documentation 
 
-If you're just coding your launcher using this API, you don't need to worry about this, as everything is taken care of for you. However, if you're trying to fork/re-create the API based on wiki, read on. You're probably aware of the fact, that Minecraft launcher was drastically changed with Minecraft release 1.6. This included new login system, new resource download system, more libraries to be downloaded, new way of launching minecraft and more. That's why some sections of this wiki listed in "Documentation" talks about Minecraft versions 1.5.2 or below (&lt;=1.5.2) or Minecraft versions 1.6 or above (>=1.6). Sometimes noted as 1.6+, I'm sorry for inconsistency, I'll clean it up sometime :)
-
+I'll be documenting these segments of work as I'll work on them, so others will be able to learn from my resources. 
 
 Sections currently documented(the sections are sorted depending on which is happening first in the launcher):
 * [[Check status of login servers|Mojang-Services-Status]]
@@ -91,6 +88,14 @@ Sections currently documented(the sections are sorted depending on which is happ
 * [[Minecraft >=1.6 resources|Minecraft-1.6-resources]]
 * [[How to run Minecraft &lt;=1.5.2 (applet requirements,properties)|Minecraft-1.5.2-Launcher]]
 * [[How to run Minecraft >=1.6|Minecraft-1.6-Launcher]]
+
+#### Deprecated concepts
+
+For a little while, there used to be two different systems of running
+minecraft. The "old" launcher for Minecraft &lt;=1.5.2 and new
+launcher for versions &gt;=1.6. I documented both of these, but most
+of the old system is gone today. I decided to keep the pages here on
+the wiki and separate them from the rest of the wiki.
 
 ### Utilities
 * JSON viewer(formats JSON string) - http://jsonviewer.stack.hu/
