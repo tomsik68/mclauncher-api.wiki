@@ -97,6 +97,8 @@ launcher for versions &gt;=1.6. I documented both of these, but most
 of the old system is gone today. I decided to keep the pages here on
 the wiki and separate them from the rest of the wiki.
 
+You can find list of deprecated concepts [[here|Deprecated-concepts]]
+
 ### Utilities
 * JSON viewer(formats JSON string) - http://jsonviewer.stack.hu/
 * Bytecode-viewer(decompiles a JAR using 3 decompilers) - https://github.com/Konloch/bytecode-viewer
