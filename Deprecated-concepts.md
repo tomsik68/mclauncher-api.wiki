@@ -6,3 +6,4 @@ Here is a list of pages describing deprecated concepts:
 * [[Old login information saving|Old-login-info-saving]]
 * [[Minecraft &lt;= 1.5.2 resources|Old-resources-listing]]
 * [[How to run Minecraft &lt;=1.5.2 (applet requirements,properties)|Minecraft-1.5.2-Launcher]]
+* [[assets.minecraft.net]]
