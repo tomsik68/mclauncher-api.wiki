@@ -87,7 +87,7 @@ I didn't figure out the difference between `time` and `releaseTime` fields, so d
 }}}
 I think this is pretty self-explanatory. It tells us which versions are latest for individual release types.
 
-==== Build the URL! ====
+==== Further steps ====
 Let's say we want to download snapshot 1.14.4-pre2. First, you need to download JSON from https://launchermeta.mojang.com/v1/packages/c95933990092b5bc44ad976bd87e76482b29c347/1.14.4-pre2.json . There, you can find more information about this version.
 
 To understand the full version information JSON, check out [[Extended version information|Extended-version-information]].
