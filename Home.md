@@ -77,16 +77,12 @@ I'll be documenting these segments of work as I'll work on them, so others will 
 
 Sections currently documented(the sections are sorted depending on which is happening first in the launcher):
 * [[Check status of login servers|Mojang-Services-Status]]
-* [[Minecraft legacy login(via login.minecraft.net)|Minecraft-legacy-login]]
 * [[New login(Yggdrasil)|New-Minecraft-authentication-a.k.a.-Yggdrasil]]
-* [[Old login information saving|Old-login-info-saving]]
 * [[New login information saving|New-login-information-saving]]
 * [[Working directory location|Working-directory]]
 * [[What you need to know before installing minecraft|Before-installing]]
 * [[Where to download minecraft.jar|Where-to-download-minecraft.jar]]
-* [[Minecraft &lt;= 1.5.2 resources|Old-resources-listing]]
 * [[Minecraft >=1.6 resources|Minecraft-1.6-resources]]
-* [[How to run Minecraft &lt;=1.5.2 (applet requirements,properties)|Minecraft-1.5.2-Launcher]]
 * [[How to run Minecraft >=1.6|Minecraft-1.6-Launcher]]
 
 #### Deprecated concepts
