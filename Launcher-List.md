@@ -1,5 +1,3 @@
-=========
-
 **If you create a launcher, you can write me an e-mail to tomsik68@gmail.com and I can add it here :)
 Your launcher doesn't have to be perfect to be added, the goal of this page is to provide people with as many launchers as possible :)**
 
@@ -27,7 +25,15 @@ Normal launcher that is similar to old legacy launcher. In the future, it'll sup
 
 Link: https://github.com/Podshot/Minecraft-Launcher
 
-====================
+### jdMinecraftLauncher
+
+jdMinecraftLauncher is an OpenSource Minecraft Launcher written in Python. You need Java and a Mojang Account to use this program.
+
+This program uses [minecraft-launcher-lib](https://pypi.org/project/minecraft-launcher-lib/) to install and start Minecraft.
+
+https://pypi.org/project/jdMinecraftLauncher/
+
+---
 
 ### OneClickMC
 
