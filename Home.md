@@ -39,7 +39,7 @@ You may have noticed some features had gone away, but that's because this projec
 
 #### What can it do right now?
 
-- Login legacy + yggdrassil
+- Login legacy + yggdrasil
 - Check version lists
 - Download Minecraft along with resources and libraries
 - Launch Minecraft
